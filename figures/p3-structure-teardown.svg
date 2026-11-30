@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+  <title id="title">徕芬 P3 标准版拆机结构复原</title>
+  <desc id="desc">左图为刀组、顶板、机芯和壳体的爆炸示意，右图为按视频拆卸动作逆推的装配顺序。虚线标出视频不可辨的连接。</desc>
+  <defs>
+    <pattern id="mesh" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+      <rect x="4" y="6" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+    </pattern>
+    <pattern id="teeth" width="7" height="8" patternUnits="userSpaceOnUse">
+      <path d="M3 0v8" stroke="#c0d4dc" stroke-width="2"/>
+    </pattern>
+    <pattern id="winding" width="4" height="5" patternUnits="userSpaceOnUse">
+      <path d="M0 1h4" stroke="#efab71" stroke-width="1.8"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#35777b" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #173137; }
+      .title { font-size: 34px; font-weight: 700; }
+      .section { font-size: 23px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 600; }
+      .body { font-size: 16px; }
+      .small { font-size: 14px; fill: #486469; }
+      .time { font-size: 14px; font-weight: 600; fill: #186d71; }
+      .leader { fill: none; stroke: #5f7a80; stroke-width: 1.3; stroke-linecap: round; stroke-linejoin: round; }
+      .unknown { fill: none; stroke: #8b593b; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .outline { stroke: #2c555d; stroke-width: 2; stroke-linejoin: round; }
+      .ref { fill: #287176; font-size: 15px; font-weight: 600; }
+    </style>
+  </defs>
+  <rect width="1280" height="920" fill="#f3f8f7"/>
+  <text x="40" y="60" class="title">徕芬 P3 标准版拆机结构复原</text>
+  <text x="40" y="92" class="body">依第三方拆机视频复原（BV1bAGz6oEr5，限所拍样机）</text>
+  <text x="40" y="117" class="small">B 站「避坑拆解」，2026-05-23 发布 · 第三方原片，非自制 · 结构示意，未按比例</text>
+
+  <rect x="40" y="144" width="730" height="733" rx="16" fill="white" stroke="#ccdeda"/>
+  <text x="64" y="184" class="section">爆炸视图</text>
+  <text x="64" y="208" class="small">刀头朝上，电机与主 PCB 以正视关系表示</text>
+  <path d="M321 218v611" stroke="#dbe8e5" stroke-width="1.5"/>
+  <g class="outline">
+    <!-- 两条弧面外网与中央齿条 -->
+    <path d="M188 252l33-23h178l-33 23z" fill="#74959d"/>
+    <path d="M188 252l33-23h178l-33 23z" fill="url(#mesh)"/>
+    <path d="M180 271l17-12h178l-17 12z" fill="#354e55"/>
+    <path d="M180 271l17-12h178l-17 12z" fill="url(#teeth)"/>
+    <path d="M156 303l33-23h178l-33 23z" fill="#74959d"/>
+    <path d="M156 303l33-23h178l-33 23z" fill="url(#mesh)"/>
+    <!-- 单侧刀组的可见内刀和弹簧 -->
+    <path d="M195 334l18-12h139l-18 12z" fill="#38535d"/>
+    <path d="M195 334l18-12h139l-18 12z" fill="url(#teeth)"/>
+    <path d="M209 341l-3 4 6 3-6 3 6 3-4 3m113-16-3 4 6 3-6 3 6 3-4 3" fill="none" stroke="#965b36"/>
+    <!-- 刀头外框与开窗底架 -->
+    <path d="M146 385l50-29h198l-50 29z M170 382l29-18h169l-28 18z" fill="#f0f3ef" fill-rule="evenodd"/>
+    <path d="M146 385h198l50-29v8l-50 29H146z M344 385v8" fill="#dbe5e1"/>
+    <path d="M146 430l50-29h198l-50 29z M179 426l37-21h146l-37 21z" fill="#3f565d" fill-rule="evenodd"/>
+    <path d="M146 430h198l50-29v7l-50 29H146z M344 430v7" fill="#2f464c"/>
+    <ellipse cx="163" cy="426" rx="4" ry="2.2" fill="#dae4e3"/>
+    <ellipse cx="377" cy="405" rx="4" ry="2.2" fill="#dae4e3"/>
+    <!-- 机身顶板及两个椭圆输出座 -->
+    <path d="M146 492l50-34h198l-50 34z" fill="#52666c"/>
+    <path d="M146 492h198l50-34v7l-50 34H146z M344 492v7" fill="#3c5259"/>
+    <ellipse cx="244" cy="475" rx="20" ry="7" fill="#d5e1df"/>
+    <ellipse cx="302" cy="475" rx="20" ry="7" fill="#d5e1df"/>
+    <path d="M246 476v-9m57 9v-9" stroke-width="4" stroke-linecap="round"/>
+    <!-- 电机框和环绕其下缘、两侧的 PCB -->
+    <path d="M167 531h38v66h143v-66h42v91H167z" fill="#5a8881"/>
+    <rect x="207" y="530" width="139" height="67" rx="6" fill="#b9cccb"/>
+    <rect x="216" y="542" width="17" height="42" rx="5" fill="#3a5058"/>
+    <rect x="319" y="542" width="17" height="42" rx="5" fill="#3a5058"/>
+    <rect x="247" y="542" width="25" height="42" rx="3" fill="#925331"/>
+    <rect x="281" y="542" width="25" height="42" rx="3" fill="#925331"/>
+    <rect x="247" y="542" width="25" height="42" rx="3" fill="url(#winding)"/>
+    <rect x="281" y="542" width="25" height="42" rx="3" fill="url(#winding)"/>
+    <rect x="175" y="539" width="18" height="17" rx="2" fill="#213d43"/>
+    <path d="M178 610h12m13 0h12m14 0h12m15 0h12m14 0h12m14 0h12m14 0h12m13 0h12" stroke="#ebefce" stroke-width="4" stroke-linecap="round"/>
+    <!-- 左右腔位及分别摆放的电芯包 -->
+    <path d="M166 648h46v46h125v-46h47v66H166z" fill="#485e63"/>
+    <rect x="175" y="657" width="28" height="41" rx="3" fill="#263b42"/>
+    <rect x="346" y="657" width="28" height="41" rx="3" fill="#263b42"/>
+    <rect x="169" y="729" width="40" height="23" rx="4" fill="#31474f"/>
+    <rect x="340" y="729" width="40" height="23" rx="4" fill="#31474f"/>
+    <!-- 壳体开口 -->
+    <path d="M151 784q0-14 24-16h202q25 3 25 16v38q0 20-24 23H175q-24-3-24-23z" fill="#d9e6e2"/>
+    <ellipse cx="276" cy="784" rx="124" ry="16" fill="#9bb5b3"/>
+    <ellipse cx="276" cy="784" rx="109" ry="10" fill="#edf4f1"/>
+    <rect x="238" y="805" width="76" height="26" rx="6" fill="#3d5359"/>
+    <rect x="261" y="813" width="30" height="9" rx="2" fill="#acbfbe"/>
+  </g>
+  <path class="unknown" d="M242 730q23-22 57 0h130"/>
+  <g class="leader">
+    <path d="M397 235h31m-50 40h50m-74 59h74m-34 45h34m-34 40h34m-34 56h34m-82 74h82m-38 48h38m-44 70h44m-26 139h26"/>
+  </g>
+  <g class="label">
+    <text x="442" y="241">两侧弧面外网 <tspan class="time">← 05:09、05:55</tspan></text>
+    <text x="442" y="281">中央齿条 <tspan class="time">← 05:09、05:37</tspan></text>
+    <text x="442" y="340">一侧排齿内刀与两处弹簧 <tspan class="time">← 05:46</tspan></text>
+    <text x="442" y="385">刀头外框 <tspan class="time">← 05:22、06:29</tspan></text>
+    <text x="442" y="425">刀头开窗底架及端螺丝 <tspan class="time">← 05:17–05:22</tspan></text>
+    <text x="442" y="481">黑色顶板及两个椭圆输出座 <tspan class="time">← 01:12、04:40</tspan></text>
+    <text x="442" y="555">带窗电机框与中部绕组 <tspan class="time">← 02:05</tspan></text>
+    <text x="442" y="603">U 形主 PCB <tspan class="time">← 01:27、06:29</tspan></text>
+    <text x="442" y="673">左右腔托架与两块电芯包 <tspan class="time">← 04:53</tspan></text>
+    <text x="442" y="812">壳体与正面窗口 <tspan class="time">← 06:53</tspan></text>
+  </g>
+  <text x="442" y="735" class="body" style="fill:#815136">电芯至主 PCB 走线：视频不可辨</text>
+
+  <rect x="790" y="144" width="450" height="733" rx="16" fill="white" stroke="#ccdeda"/>
+  <text x="814" y="184" class="section">装配顺序示意</text>
+  <text x="814" y="208" class="small">按拆卸画面逆推，箭头表示部件层次</text>
+  <g fill="#eff7f5" stroke="#cbdeda">
+    <rect x="814" y="236" width="402" height="79" rx="10"/>
+    <rect x="814" y="339" width="402" height="79" rx="10"/>
+    <rect x="814" y="442" width="402" height="79" rx="10"/>
+    <rect x="814" y="545" width="402" height="79" rx="10"/>
+    <rect x="814" y="648" width="402" height="79" rx="10"/>
+  </g>
+  <g stroke="#35777b" stroke-width="1.5" marker-end="url(#arrow)">
+    <path d="M1015 319v16"/><path d="M1015 422v16"/><path d="M1015 525v16"/><path d="M1015 628v16"/>
+  </g>
+  <g class="label">
+    <text x="834" y="267">机芯内部：电芯托架、主 PCB 与电机</text>
+    <text x="834" y="370">机芯入壳</text>
+    <text x="834" y="473">机身顶板端部螺丝就位</text>
+    <text x="834" y="576">刀组入外框，底架两端螺丝就位</text>
+    <text x="834" y="679">整组刀头合回机身顶面</text>
+  </g>
+  <g class="ref">
+    <text x="834" y="294">01:27 · 04:53 · 06:29</text>
+    <text x="834" y="397">01:21</text>
+    <text x="834" y="500">01:12 · 01:17</text>
+    <text x="834" y="603">05:17 · 05:19 · 05:22</text>
+    <text x="834" y="706">00:37 · 01:12</text>
+  </g>
+  <rect x="814" y="746" width="402" height="91" rx="10" class="unknown"/>
+  <text x="834" y="776" class="label" style="fill:#815136">视频不可辨</text>
+  <text x="834" y="805" class="body">电芯接线端点、机芯内部装配先后、</text>
+  <text x="834" y="826" class="body">刀头与机身的具体锁合细节</text>
+</svg>

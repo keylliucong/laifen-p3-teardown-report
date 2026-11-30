@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+  <title id="title">有色 MINI 5 PRO 拆机结构复原</title>
+  <desc id="desc">左图为按 30 张自制拆解照片复原的爆炸视图，自下而上为底盖、主板、电芯、两组白色驱动支架与中央传动件、机身顶部触点座、刀头总成。右图为装配顺序。实线连接为照片可见并标编号，虚线为推断并注明理由。</desc>
+  <defs>
+    <pattern id="mesh" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+      <rect x="4" y="6" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+    </pattern>
+    <pattern id="gold" width="9" height="8" patternUnits="userSpaceOnUse">
+      <rect width="9" height="8" fill="#d9a642"/>
+      <path d="M2 0v8M6 0v8" stroke="#b9862c" stroke-width="1.2"/>
+    </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#35777b" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #173137; }
+      .title { font-size: 34px; font-weight: 700; }
+      .section { font-size: 23px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 600; }
+      .body { font-size: 16px; }
+      .small { font-size: 14px; fill: #486469; }
+      .ref { font-size: 15px; font-weight: 600; fill: #287176; }
+      .leader { fill: none; stroke: #5f7a80; stroke-width: 1.3; stroke-linecap: round; }
+      .unknown { fill: none; stroke: #8b593b; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .outline { stroke: #2c555d; stroke-width: 2; stroke-linejoin: round; }
+      .stepno { font-size: 20px; font-weight: 700; fill: #ffffff; }
+    </style>
+  </defs>
+  <rect width="1280" height="920" fill="#f3f8f7"/>
+
+  <text x="40" y="58" class="title">有色 MINI 5 PRO 拆机结构复原</text>
+  <text x="40" y="90" class="body">依自制拆解照片复原（2026-11-30，issue #1 共 30 张）· T1 实拍</text>
+  <text x="40" y="115" class="small">委托人实拍，非网络素材 · 结构示意，未按比例 · 实线＝照片可见并标编号，虚线＝推断并注明理由</text>
+
+  <!-- 左：爆炸视图 -->
+  <rect x="40" y="140" width="730" height="737" rx="16" fill="white" stroke="#ccdeda"/>
+  <text x="64" y="178" class="section">爆炸视图</text>
+  <text x="64" y="202" class="small">刀头朝上，自下而上：底盖 → 主板 → 电芯 → 驱动支架与传动 → 顶部触点座 → 刀头总成</text>
+
+  <!-- 层 6：刀头总成 -->
+  <g>
+    <rect x="120" y="238" width="300" height="74" rx="14" fill="#f0f3ef" class="outline"/>
+    <rect x="132" y="248" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
+    <rect x="132" y="268" width="276" height="12" rx="5" fill="url(#gold)" stroke="#b9862c"/>
+    <rect x="132" y="284" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
+    <text x="440" y="268" class="label">刀头总成</text>
+    <text x="440" y="290" class="ref">#14 / #15 / #16</text>
+    <text x="440" y="310" class="small">3 列密孔网＋2 列金色排梳，五列等宽</text>
+  </g>
+
+  <!-- 层 5：顶部触点座 -->
+  <g>
+    <rect x="150" y="350" width="240" height="56" rx="10" fill="#cfd8d6" class="outline"/>
+    <rect x="186" y="366" width="34" height="24" rx="4" fill="#8fa3a0"/>
+    <rect x="320" y="366" width="34" height="24" rx="4" fill="#8fa3a0"/>
+    <circle cx="176" cy="392" r="4" fill="#5b6f6c"/><circle cx="364" cy="392" r="4" fill="#5b6f6c"/>
+    <circle cx="176" cy="364" r="4" fill="#5b6f6c"/><circle cx="364" cy="364" r="4" fill="#5b6f6c"/>
+    <text x="440" y="372" class="label">机身顶部触点座</text>
+    <text x="440" y="394" class="ref">#13 / #16 / #30</text>
+    <text x="440" y="414" class="small">两端方槽为插脚入口；四颗十字螺丝固定金属座</text>
+  </g>
+
+  <!-- 层 4：驱动支架与中央传动 -->
+  <g>
+    <rect x="160" y="450" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
+    <rect x="310" y="450" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
+    <rect x="246" y="462" width="48" height="40" rx="6" fill="#3f565d" class="outline"/>
+    <path d="M256 472v20M270 472v20M284 472v20" stroke="#9fb7bb" stroke-width="3"/>
+    <text x="440" y="474" class="label">两组白色支架＋中央传动件</text>
+    <text x="440" y="496" class="ref">#20 / #21 / #27 / #28</text>
+    <text x="440" y="516" class="small">支架位置与传动件可见；是否各自带独立线圈未证</text>
+  </g>
+
+  <!-- 层 3：电芯 -->
+  <g>
+    <rect x="176" y="552" width="188" height="52" rx="10" fill="#2f464c" class="outline"/>
+    <rect x="188" y="562" width="164" height="10" rx="4" fill="#7a8b8a"/>
+    <text x="440" y="572" class="label">软包电芯（铝塑膜）</text>
+    <text x="440" y="594" class="ref">#24 / #29</text>
+    <text x="440" y="614" class="small">包膜印供应商地址；厂名被泡棉遮挡，串并联待走线</text>
+  </g>
+
+  <!-- 层 2：主板 -->
+  <g>
+    <rect x="164" y="640" width="212" height="66" rx="8" fill="#1f3338" class="outline"/>
+    <rect x="196" y="662" width="40" height="22" rx="4" fill="#6f8483"/>
+    <circle cx="262" cy="672" r="9" fill="#c9d3d1"/>
+    <text x="440" y="660" class="label">主板（正反双面）</text>
+    <text x="440" y="682" class="ref">#25 / #26</text>
+    <text x="440" y="702" class="small">BT-ANT1 双面同位置；Type-C、2R2、Y1 可见</text>
+  </g>
+
+  <!-- 层 1：底盖 -->
+  <g>
+    <rect x="150" y="726" width="240" height="48" rx="8" fill="#c9d3d1" class="outline"/>
+    <circle cx="176" cy="750" r="5" fill="#6b7d7a"/><circle cx="364" cy="750" r="5" fill="#6b7d7a"/>
+    <circle cx="206" cy="738" r="5" fill="#6b7d7a"/><circle cx="334" cy="738" r="5" fill="#6b7d7a"/>
+    <text x="440" y="744" class="label">底盖（金属板＋4 螺丝）</text>
+    <text x="440" y="766" class="ref">#17 / #18 / #19</text>
+    <text x="440" y="786" class="small">4 颗十字螺丝＋卡扣，内衬标 ABS+TPU</text>
+  </g>
+
+  <!-- 层间连接：实线=照片可见 -->
+  <g class="leader">
+    <path d="M270 726V710" marker-end="url(#arrow)"/>
+    <path d="M270 640V624" marker-end="url(#arrow)"/>
+    <path d="M270 552V534" marker-end="url(#arrow)"/>
+    <path d="M270 450V432" marker-end="url(#arrow)"/>
+    <path d="M270 350V332" marker-end="url(#arrow)"/>
+  </g>
+  <!-- 推断连接：虚线 -->
+  <path class="unknown" d="M195 746c-40 0-40-120 0-120"/>
+  <path class="unknown" d="M345 746c40 0 40-120 0-120"/>
+  <text x="64" y="846" class="small">虚线＝走线与线圈连接等照片不可辨处（推断）</text>
+
+  <!-- 右：装配顺序 -->
+  <rect x="790" y="140" width="450" height="737" rx="16" fill="white" stroke="#ccdeda"/>
+  <text x="814" y="178" class="section">装配顺序</text>
+  <text x="814" y="202" class="small">按照片可复原的顺序排列；每步给依据编号</text>
+
+  <g>
+    <circle cx="826" cy="248" r="16" fill="#2f7d7a"/><text x="818" y="255" class="stepno">1</text>
+    <text x="856" y="244" class="label">底盖朝下放平</text>
+    <text x="856" y="265" class="small">先记 4 孔位与卡扣方向　#17 / #19</text>
+
+    <circle cx="826" cy="318" r="16" fill="#2f7d7a"/><text x="818" y="325" class="stepno">2</text>
+    <text x="856" y="314" class="label">装主板，口朝底盖</text>
+    <text x="856" y="335" class="small">Type-C 对底盖孔位，先拍连线再固定　#25 / #26</text>
+
+    <circle cx="826" cy="388" r="16" fill="#2f7d7a"/><text x="818" y="395" class="stepno">3</text>
+    <text x="856" y="384" class="label">放电芯与泡棉</text>
+    <text x="856" y="405" class="small">软包居壳内一侧，走线沿边　#24 / #29</text>
+
+    <circle cx="826" cy="458" r="16" fill="#2f7d7a"/><text x="818" y="465" class="stepno">4</text>
+    <text x="856" y="454" class="label">扣两组白支架，插中央传动件</text>
+    <text x="856" y="475" class="small">支架对位后压入，传动件居中　#20 / #21 / #27</text>
+
+    <circle cx="826" cy="528" r="16" fill="#2f7d7a"/><text x="818" y="535" class="stepno">5</text>
+    <text x="856" y="524" class="label">装顶部触点座，拧 4 颗螺丝</text>
+    <text x="856" y="545" class="small">两方槽朝刀头，螺丝对角拧　#13 / #30</text>
+
+    <circle cx="826" cy="598" r="16" fill="#2f7d7a"/><text x="818" y="605" class="stepno">6</text>
+    <text x="856" y="594" class="label">扣刀头总成</text>
+    <text x="856" y="615" class="small">插脚对触点座压合，听/看是否到位　#14 / #15</text>
+  </g>
+
+  <path d="M826 614v36" class="leader" marker-end="url(#arrow)"/>
+  <text x="814" y="684" class="body">复装后先空载运行 10 s，再上须样；</text>
+  <text x="814" y="708" class="body">任何一步遇阻即停，记录后再动。</text>
+  <text x="814" y="746" class="small">依据强度：本图全部实线条目来自自制照片（T1）；</text>
+  <text x="814" y="768" class="small">虚线仅用于走线与线圈连接等照片不可辨处（推断）。</text>
+  <text x="814" y="806" class="ref">未证：刀网厚度、电芯厂名、芯片型号、是否两组独立电机</text>
+  <text x="814" y="830" class="small">以上四项需千分尺／掀泡棉／微距／拆到电机本体</text>
+
+  <text x="40" y="900" class="small">源文件：figures/yoose-structure-teardown.svg（可编辑）· 对照：徕芬为视频复原 T2，本图为实拍复原 T1</text>
+</svg>
