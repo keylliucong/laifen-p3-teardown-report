@@ -1,3 +1,4 @@
-# 结构示意图白名单（本地 SVG / PNG 构建产物，非照片）
+# 结构示意图白名单（本地 SVG/PNG 构建产物，非照片）
 6ae9fc258f182e3b507b4d11553e14bb07df560b13d10d2f50ba1f7ea7636c43
+b21ab9dd9bc18e4df95920c75392a3ebe5d96dd2ccb910f3f584f13af22f50c7
 e4e282ba673dec96a21ab001f4381392f4fbc066d6651fef1fd9ac3ff804fc40
