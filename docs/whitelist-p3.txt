@@ -1,0 +1,3 @@
+# 结构性白名单：由 figures/p3-structure-teardown.svg 在构建时渲染出的 PNG（非帧、非照片）
+# 该图的来源是本地 SVG，哈希随渲染器版本变化，故单列
+6ae9fc258f182e3b507b4d11553e14bb07df560b13d10d2f50ba1f7ea7636c43
