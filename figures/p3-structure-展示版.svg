@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-label="产品结构示意">
+  <defs>
+    <pattern id="mesh" width="12" height="10" patternUnits="userSpaceOnUse">
+      <rect x="1" y="1" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+      <rect x="4" y="6" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+    </pattern>
+    <style>
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #2c3d42; }
+      .name { font-size: 22px; font-weight: 600; }
+      .spine { stroke: #b6c3c5; stroke-width: 1.6; fill: none; }
+      .outline { stroke: #2c555d; stroke-width: 2.4; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1280" height="920" fill="#ffffff"/>
+
+  <g class="spine">
+    <path d="M1010 110V742"/>
+    <path d="M1010 110H934"/>
+    <path d="M1010 152H934"/>
+    <path d="M1010 212H934"/>
+    <path d="M1010 290H934"/>
+    <path d="M1010 404H934"/>
+    <path d="M1010 516H934"/>
+    <path d="M1010 628H934"/>
+    <path d="M1010 742H934"/>
+  </g>
+
+  <!-- 刀头总成：三列（两侧网 + 中置梳齿） -->
+  <g>
+    <rect x="360" y="112" width="500" height="124" rx="20" fill="#f0f3ef" class="outline"/>
+    <rect x="382" y="134" width="132" height="82" rx="10" fill="url(#mesh)" stroke="#8fb0b6" stroke-width="2"/>
+    <rect x="544" y="140" width="132" height="70" rx="10" fill="#3f565d" stroke="#2c555d" stroke-width="2"/>
+    <rect x="706" y="134" width="132" height="82" rx="10" fill="url(#mesh)" stroke="#8fb0b6" stroke-width="2"/>
+  </g>
+
+  <!-- 顶板 -->
+  <g>
+    <rect x="404" y="252" width="412" height="76" rx="14" fill="#cfd8d6" class="outline"/>
+    <rect x="446" y="274" width="328" height="32" rx="8" fill="#aebcb9"/>
+  </g>
+
+  <!-- 驱动单元（两组，按保守形态画成一体） -->
+  <g>
+    <rect x="430" y="360" width="360" height="88" rx="16" fill="#f4f6f3" class="outline"/>
+    <rect x="454" y="382" width="312" height="44" rx="10" fill="#dfe6e2" stroke="#2c555d" stroke-width="2"/>
+    <path d="M500 392v24M540 392v24M580 392v24M620 392v24M660 392v24M700 392v24" stroke="#9fb7bb" stroke-width="3"/>
+  </g>
+
+  <!-- 主板 -->
+  <g>
+    <rect x="404" y="486" width="412" height="80" rx="12" fill="#1f3338" class="outline"/>
+    <rect x="440" y="506" width="86" height="38" rx="6" fill="#6f8483"/>
+    <circle cx="560" cy="525" r="13" fill="#c9d3d1"/>
+    <rect x="700" y="510" width="86" height="30" rx="5" fill="#8a9c9a"/>
+  </g>
+
+  <!-- 电芯（双电芯，画成一排两块） -->
+  <g>
+    <rect x="430" y="598" width="172" height="64" rx="12" fill="#2f464c" class="outline"/>
+    <rect x="618" y="598" width="172" height="64" rx="12" fill="#2f464c" class="outline"/>
+    <rect x="452" y="616" width="128" height="12" rx="5" fill="#7a8b8a"/>
+    <rect x="640" y="616" width="128" height="12" rx="5" fill="#7a8b8a"/>
+  </g>
+
+  <!-- 壳体 -->
+  <g>
+    <rect x="396" y="700" width="428" height="80" rx="14" fill="#e7ece9" class="outline"/>
+    <path d="M424 722h372" stroke="#c2cecb" stroke-width="3"/>
+  </g>
+
+  <text x="900" y="118" class="name">刀头总成</text>
+  <text x="900" y="160" class="name">外刀网</text>
+  <text x="900" y="220" class="name">内刀</text>
+  <text x="900" y="298" class="name">顶板</text>
+  <text x="900" y="412" class="name">驱动单元</text>
+  <text x="900" y="524" class="name">主板</text>
+  <text x="900" y="636" class="name">电芯</text>
+  <text x="900" y="750" class="name">壳体</text>
+</svg>
