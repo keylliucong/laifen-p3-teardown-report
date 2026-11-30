@@ -8,11 +8,15 @@
 
 ## 交付物
 
-- [PPTX（16 页）](deck/laifen-p3-yoose-mini5pro-v2.pptx) — 可直接演示，四张图均为可编辑矢量形状
-- [PDF（16 页）](deck/laifen-p3-yoose-mini5pro-v2.pdf) — 手机阅读版
-- [口播稿](deck/speaker-notes.md) — 与备注页同文，逐页 2–4 句
+| 交付物 | 页数 | 说明 | PPTX | PDF | 口播稿 |
+|---|---:|---|---|---|---|
+| 对比版 | 18 | 对比版 v3，补充商品详情页数据，未实物拆解 | [下载](deck/laifen-p3-yoose-mini5pro-v3.pptx) | [下载](deck/laifen-p3-yoose-mini5pro-v3.pdf) | [查看](deck/speaker-notes-v3.md) |
+| 徕芬 P3 单机拆机前资料版 | 17 | 拆机前资料版 v1，未实物拆解 | [下载](deck/laifen-p3-teardown-20261130.pptx) | [下载](deck/laifen-p3-teardown-20261130.pdf) | [查看](deck/speaker-notes-laifen.md) |
+| 有色 MINI 5 PRO 单机拆机前资料版 | 17 | 拆机前资料版 v1，未实物拆解 | [下载](deck/yoose-mini5pro-teardown-20261130.pptx) | [下载](deck/yoose-mini5pro-teardown-20261130.pdf) | [查看](deck/speaker-notes-yoose.md) |
 
-v1 的两份旧 deck 仍保留在 [`/v1/`](v1/)。本仓库不含 v2 PPT 生成脚本。运行该脚本需要仓库外的证据表。
+对比版 v2（16 页）仍可下载。[PPTX](deck/laifen-p3-yoose-mini5pro-v2.pptx) · [PDF](deck/laifen-p3-yoose-mini5pro-v2.pdf) · [口播稿](deck/speaker-notes.md)
+
+两份旧单机演示见 [v1 归档](v1/)。 本仓库不含 v2 PPT 生成脚本。运行该脚本需要仓库外的证据表。
 
 ## v2 相对 v1 的变更
 
@@ -31,6 +35,7 @@ v1 的两份旧 deck 仍保留在 [`/v1/`](v1/)。本仓库不含 v2 PPT 生成�
 - v2.3：修正覆盖口径——原「72 格里 55 格无法核实」改为「11 格无任何可核数据、1 格口径不可比、35 格证据行补录中」；55 是「含未核标记的格数」，不是「查不到的格数」，两者不可互换。
 - v2.4：证据行补录完成（证据表 113→161 行），72 格覆盖状态定为 60 有行／11 未核／1 不可比；「正在补录」表述同步移除。
 - v2.5：发布 16 页 PPTX、PDF 和口播稿，新增[发布检查表](docs/发布检查表.md)。
+- v2.6：对比版 v3（18 页，补详情页数据）；新增两份单机拆机前资料版（各 17 页）。
 
 ## 声明与许可
 
