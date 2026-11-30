@@ -1,4 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-label="产品结构示意">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
+  <title id="title">有色 MINI 5 PRO 拆机结构复原</title>
+  <desc id="desc">按 30 张自制拆机照片复原的爆炸视图与装配顺序。七层自下而上：底盖、内衬壳、软包电芯、主板、两组白色驱动支架与中央传动件、机身顶部金属座与触点、刀头总成。实线为照片可见并标编号，虚线为推断。</desc>
   <defs>
     <pattern id="mesh" width="12" height="10" patternUnits="userSpaceOnUse">
       <rect x="1" y="1" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
@@ -8,82 +10,152 @@
       <rect width="9" height="8" fill="#d9a642"/>
       <path d="M2 0v8M6 0v8" stroke="#b9862c" stroke-width="1.2"/>
     </pattern>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M1 1l6 3-6 3" fill="none" stroke="#35777b" stroke-width="1.5" stroke-linecap="round"/>
+    </marker>
     <style>
-      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #2c3d42; }
-      .name { font-size: 22px; font-weight: 600; }
-      .spine { stroke: #b6c3c5; stroke-width: 1.6; fill: none; }
-      .outline { stroke: #2c555d; stroke-width: 2.4; stroke-linejoin: round; }
+      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #173137; }
+      .title { font-size: 34px; font-weight: 700; }
+      .section { font-size: 23px; font-weight: 700; }
+      .label { font-size: 17px; font-weight: 600; }
+      .body { font-size: 16px; }
+      .small { font-size: 14px; fill: #486469; }
+      .ref { font-size: 15px; font-weight: 600; fill: #287176; }
+      .legend { font-size: 13px; fill: #486469; }
+      .leader { fill: none; stroke: #5f7a80; stroke-width: 1.3; stroke-linecap: round; }
+      .unknown { fill: none; stroke: #8b593b; stroke-width: 1.6; stroke-dasharray: 5 4; }
+      .outline { stroke: #2c555d; stroke-width: 2; stroke-linejoin: round; }
+      .stepno { font-size: 20px; font-weight: 700; fill: #ffffff; }
     </style>
   </defs>
-  <rect width="1280" height="920" fill="#ffffff"/>
+  <rect width="1280" height="920" fill="#f3f8f7"/>
 
-  <!-- 单条主引出线 + 分支 -->
-  <g class="spine">
-    <path d="M1010 110V742"/>
-    <path d="M1010 110H934"/>
-    <path d="M1010 152H934"/>
-    <path d="M1010 212H934"/>
-    <path d="M1010 282H934"/>
-    <path d="M1010 402H934"/>
-    <path d="M1010 516H934"/>
-    <path d="M1010 628H934"/>
-    <path d="M1010 742H934"/>
+  <!-- 图层 3：文字层 -->
+  <g id="layer-text">
+    
+    
+    
+    <text x="64" y="178" class="section">爆炸视图</text>
+    
+
+    <!-- 部件标签 -->
+    <text x="440" y="268" class="label">刀头总成</text>
+    
+
+    <text x="440" y="340" class="label">机身顶部金属座与触点</text>
+    
+
+    <text x="440" y="440" class="label">两组白色支架＋中央传动件</text>
+    
+
+    <text x="440" y="560" class="label">主板正反双面</text>
+    
+
+    <text x="440" y="646" class="label">软包电芯（铝塑膜）</text>
+    
+
+    <text x="440" y="726" class="label">内衬壳 ABS+TPU</text>
+    
+
+    <text x="440" y="800" class="label">底盖金属板＋4 螺丝</text>
+    
+
+    <!-- 右栏 -->
+    <text x="814" y="178" class="section">装配顺序</text>
+    
   </g>
 
-  <!-- 刀头总成 -->
-  <g>
-    <rect x="360" y="112" width="500" height="124" rx="20" fill="#f0f3ef" class="outline"/>
-    <rect x="382" y="132" width="456" height="26" rx="10" fill="url(#mesh)" stroke="#8fb0b6" stroke-width="2"/>
-    <rect x="382" y="164" width="456" height="18" rx="8" fill="url(#gold)" stroke="#b9862c" stroke-width="2"/>
-    <rect x="382" y="196" width="456" height="22" rx="9" fill="#3f565d" stroke="#2c555d" stroke-width="2"/>
+  <!-- 图层 1：零件层（七层，自上而下） -->
+  <g id="layer-parts">
+    <!-- 1 刀头总成 -->
+    <rect x="120" y="238" width="300" height="74" rx="14" fill="#f0f3ef" class="outline"/>
+    <rect x="132" y="248" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
+    <rect x="132" y="268" width="276" height="12" rx="5" fill="url(#gold)" stroke="#b9862c"/>
+    <rect x="132" y="284" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
+
+    <!-- 2 顶部金属座 -->
+    <rect x="150" y="318" width="240" height="56" rx="10" fill="#cfd8d6" class="outline"/>
+    <rect x="186" y="334" width="34" height="24" rx="4" fill="#8fa3a0"/>
+    <rect x="320" y="334" width="34" height="24" rx="4" fill="#8fa3a0"/>
+    <circle cx="176" cy="360" r="4" fill="#5b6f6c"/><circle cx="364" cy="360" r="4" fill="#5b6f6c"/>
+    <circle cx="176" cy="332" r="4" fill="#5b6f6c"/><circle cx="364" cy="332" r="4" fill="#5b6f6c"/>
+
+    <!-- 3 驱动支架与传动件 -->
+    <rect x="160" y="410" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
+    <rect x="310" y="410" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
+    <rect x="246" y="422" width="48" height="40" rx="6" fill="#3f565d" class="outline"/>
+    <path d="M256 432v20M270 432v20M284 432v20" stroke="#9fb7bb" stroke-width="3"/>
+
+    <!-- 4 主板 -->
+    <rect x="164" y="524" width="212" height="66" rx="8" fill="#1f3338" class="outline"/>
+    <rect x="196" y="546" width="40" height="22" rx="4" fill="#6f8483"/>
+    <circle cx="262" cy="556" r="9" fill="#c9d3d1"/>
+
+    <!-- 5 电芯 -->
+    <rect x="176" y="612" width="188" height="52" rx="10" fill="#2f464c" class="outline"/>
+    <rect x="188" y="622" width="164" height="10" rx="4" fill="#7a8b8a"/>
+
+    <!-- 6 内衬壳 -->
+    <rect x="152" y="690" width="236" height="40" rx="8" fill="#e7ece9" stroke="#2c555d" stroke-width="2"/>
+    
+
+    <!-- 7 底盖 -->
+    <rect x="150" y="756" width="240" height="48" rx="8" fill="#c9d3d1" class="outline"/>
+    <circle cx="176" cy="780" r="5" fill="#6b7d7a"/><circle cx="364" cy="780" r="5" fill="#6b7d7a"/>
+    <circle cx="206" cy="768" r="5" fill="#6b7d7a"/><circle cx="334" cy="768" r="5" fill="#6b7d7a"/>
   </g>
 
-  <!-- 驱动单元：两块支架 + 中央传动件 -->
-  <g>
-    <rect x="430" y="252" width="360" height="96" rx="16" fill="#f4f6f3" class="outline"/>
-    <rect x="452" y="274" width="88" height="52" rx="10" fill="#ffffff" stroke="#2c555d" stroke-width="2"/>
-    <rect x="680" y="274" width="88" height="52" rx="10" fill="#ffffff" stroke="#2c555d" stroke-width="2"/>
-    <rect x="574" y="278" width="44" height="44" rx="8" fill="#3f565d" stroke="#2c555d" stroke-width="2"/>
-    <path d="M582 288v24M596 288v24M610 288v24" stroke="#9fb7bb" stroke-width="3"/>
+  <!-- 图层 2：标线层 -->
+  <g id="layer-leaders">
+    <g class="leader">
+      <path d="M270 318v-14" marker-end="url(#arrow)"/>
+      <path d="M270 410v-14" marker-end="url(#arrow)"/>
+      <path d="M270 524v-14" marker-end="url(#arrow)"/>
+      <path d="M270 612v-14" marker-end="url(#arrow)"/>
+      <path d="M270 690v-14" marker-end="url(#arrow)"/>
+      <path d="M270 756v-14" marker-end="url(#arrow)"/>
+    </g>
+    <!-- 推断：走线与线圈连接 -->
+    
+    
+    
+    
+    
+    
   </g>
 
-  <!-- 主板 -->
-  <g>
-    <rect x="404" y="372" width="412" height="88" rx="12" fill="#1f3338" class="outline"/>
-    <rect x="440" y="396" width="86" height="38" rx="6" fill="#6f8483"/>
-    <circle cx="560" cy="415" r="13" fill="#c9d3d1"/>
-    <rect x="700" y="400" width="86" height="30" rx="5" fill="#8a9c9a"/>
-  </g>
+  <!-- 右栏装配顺序（属文字层内容，独立成组便于改） -->
+  <g id="layer-steps">
+    <circle cx="826" cy="248" r="16" fill="#2f7d7a"/><text x="818" y="255" class="stepno">1</text>
+    <text x="856" y="244" class="label">底盖朝下放平</text>
+    
 
-  <!-- 电芯 -->
-  <g>
-    <rect x="430" y="486" width="360" height="70" rx="12" fill="#2f464c" class="outline"/>
-    <rect x="458" y="504" width="304" height="14" rx="6" fill="#7a8b8a"/>
-    <rect x="458" y="526" width="90" height="12" rx="5" fill="#9fb0ad"/>
-  </g>
+    <circle cx="826" cy="318" r="16" fill="#2f7d7a"/><text x="818" y="325" class="stepno">2</text>
+    <text x="856" y="314" class="label">放内衬壳 ABS+TPU</text>
+    
 
-  <!-- 内衬壳 -->
-  <g>
-    <rect x="396" y="598" width="428" height="64" rx="14" fill="#e7ece9" class="outline"/>
-    <path d="M424 618h372" stroke="#c2cecb" stroke-width="3"/>
-  </g>
+    <circle cx="826" cy="388" r="16" fill="#2f7d7a"/><text x="818" y="395" class="stepno">3</text>
+    <text x="856" y="384" class="label">装主板，口朝底盖</text>
+    
 
-  <!-- 底盖 -->
-  <g>
-    <rect x="396" y="704" width="428" height="76" rx="14" fill="#c9d3d1" class="outline"/>
-    <circle cx="432" cy="742" r="7" fill="#6b7d7a"/>
-    <circle cx="788" cy="742" r="7" fill="#6b7d7a"/>
-    <circle cx="472" cy="724" r="7" fill="#6b7d7a"/>
-    <circle cx="748" cy="724" r="7" fill="#6b7d7a"/>
-  </g>
+    <circle cx="826" cy="458" r="16" fill="#2f7d7a"/><text x="818" y="465" class="stepno">4</text>
+    <text x="856" y="454" class="label">放电芯与泡棉</text>
+    
 
-  <!-- 零件名（≤6 字，无其他文字） -->
-  <text x="900" y="118" class="name">刀头总成</text>
-  <text x="900" y="160" class="name">外刀网</text>
-  <text x="900" y="220" class="name">内刀</text>
-  <text x="900" y="290" class="name">驱动单元</text>
-  <text x="900" y="410" class="name">主板</text>
-  <text x="900" y="524" class="name">电芯</text>
-  <text x="900" y="636" class="name">内衬壳</text>
-  <text x="900" y="750" class="name">底盖</text>
+    <circle cx="826" cy="528" r="16" fill="#2f7d7a"/><text x="818" y="535" class="stepno">5</text>
+    <text x="856" y="524" class="label">扣两组白支架，插中央传动件</text>
+    
+
+    <circle cx="826" cy="598" r="16" fill="#2f7d7a"/><text x="818" y="605" class="stepno">6</text>
+    <text x="856" y="594" class="label">装顶部金属座，拧 4 颗螺丝</text>
+    
+
+    <circle cx="826" cy="668" r="16" fill="#2f7d7a"/><text x="818" y="675" class="stepno">7</text>
+    <text x="856" y="664" class="label">扣刀头总成</text>
+    
+
+    <path d="M826 684v46" class="leader" marker-end="url(#arrow)"/>
+    
+    
+  </g>
 </svg>
