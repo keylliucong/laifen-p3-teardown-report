@@ -11,8 +11,8 @@
 | 交付物 | 页数 | 说明 | PPTX | PDF | 口播稿 |
 |---|---:|---|---|---|---|
 | 对比版 | 18 | 对比版 v3，补充商品详情页数据，未实物拆解 | [下载](deck/laifen-p3-yoose-mini5pro-v3.pptx) | [下载](deck/laifen-p3-yoose-mini5pro-v3.pdf) | [查看](deck/speaker-notes-v3.md) |
-| 徕芬 P3 单机拆机前资料版 | 23 | 拆机前资料版 v2，未实物拆解 | [下载](deck/laifen-p3-teardown-20261130.pptx) | [下载](deck/laifen-p3-teardown-20261130.pdf) | [查看 v1 口播稿](deck/speaker-notes-laifen.md) |
-| 有色 MINI 5 PRO 单机拆机前资料版 | 20 | 拆机前资料版 v2，未实物拆解 | [下载](deck/yoose-mini5pro-teardown-20261130.pptx) | [下载](deck/yoose-mini5pro-teardown-20261130.pdf) | [查看 v1 口播稿](deck/speaker-notes-yoose.md) |
+| 徕芬 P3 单机拆机前资料版 | 23 | 拆机前资料版 v2，未实物拆解 | [下载](deck/laifen-p3-teardown-20261130.pptx) | [下载](deck/laifen-p3-teardown-20261130.pdf) | [查看](deck/speaker-notes-laifen.md) |
+| 有色 MINI 5 PRO 单机拆机前资料版 | 20 | 拆机前资料版 v2，未实物拆解 | [下载](deck/yoose-mini5pro-teardown-20261130.pptx) | [下载](deck/yoose-mini5pro-teardown-20261130.pdf) | [查看](deck/speaker-notes-yoose.md) |
 
 对比版 v2（16 页）仍可下载。[PPTX](deck/laifen-p3-yoose-mini5pro-v2.pptx) · [PDF](deck/laifen-p3-yoose-mini5pro-v2.pdf) · [口播稿](deck/speaker-notes.md)
 
@@ -37,6 +37,7 @@
 - v2.5：发布 16 页 PPTX、PDF 和口播稿，新增[发布检查表](docs/发布检查表.md)。
 - v2.6：对比版 v3（18 页，补详情页数据）；新增两份单机拆机前资料版（各 17 页）。
 - v2.7：单机两份升 v2（徕芬 23 页含第三方逐帧证据，有色 20 页为公开资料复原）；照片位扩至 13 个，附录加 14 项拍摄清单。
+- v2.8：单机两份口播稿同步至 v2（23/20 页），移除 v1 说明。
 
 ## 声明与许可
 
