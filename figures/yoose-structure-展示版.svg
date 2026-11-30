@@ -1,161 +1,277 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" role="img" aria-labelledby="title desc">
-  <title id="title">有色 MINI 5 PRO 拆机结构复原</title>
-  <desc id="desc">按 30 张自制拆机照片复原的爆炸视图与装配顺序。七层自下而上：底盖、内衬壳、软包电芯、主板、两组白色驱动支架与中央传动件、机身顶部金属座与触点、刀头总成。实线为照片可见并标编号，虚线为推断。</desc>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="920" viewBox="0 0 1280 920" stroke-linecap="round" stroke-linejoin="round" role="img" aria-labelledby="title">
+  <title id="title">有色 MINI 5 PRO 结构示意</title>
   <defs>
-    <pattern id="mesh" width="12" height="10" patternUnits="userSpaceOnUse">
-      <rect x="1" y="1" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
-      <rect x="4" y="6" width="7" height="3.2" rx="1.6" fill="#f5fbfc"/>
+    <pattern id="foil-grid" patternUnits="userSpaceOnUse" width="7" height="7">
+      <rect width="7" height="7" fill="rgb(213,213,213)"/>
+      <rect x=".7" y=".7" width="2.9" height="2.3" rx="1.1" fill="rgb(76,76,76)"/>
+      <rect x="4" y="4.1" width="2.9" height="2.3" rx="1.1" fill="rgb(76,76,76)"/>
     </pattern>
-    <pattern id="gold" width="9" height="8" patternUnits="userSpaceOnUse">
-      <rect width="9" height="8" fill="#d9a642"/>
-      <path d="M2 0v8M6 0v8" stroke="#b9862c" stroke-width="1.2"/>
-    </pattern>
-    <marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse">
-      <path d="M1 1l6 3-6 3" fill="none" stroke="#35777b" stroke-width="1.5" stroke-linecap="round"/>
-    </marker>
-    <style>
-      text { font-family: "PingFang SC", "Noto Sans CJK SC", "Microsoft YaHei", sans-serif; fill: #173137; }
-      .title { font-size: 34px; font-weight: 700; }
-      .section { font-size: 23px; font-weight: 700; }
-      .label { font-size: 17px; font-weight: 600; }
-      .body { font-size: 16px; }
-      .small { font-size: 14px; fill: #486469; }
-      .ref { font-size: 15px; font-weight: 600; fill: #287176; }
-      .legend { font-size: 13px; fill: #486469; }
-      .leader { fill: none; stroke: #5f7a80; stroke-width: 1.3; stroke-linecap: round; }
-      .unknown { fill: none; stroke: #8b593b; stroke-width: 1.6; stroke-dasharray: 5 4; }
-      .outline { stroke: #2c555d; stroke-width: 2; stroke-linejoin: round; }
-      .stepno { font-size: 20px; font-weight: 700; fill: #ffffff; }
-    </style>
   </defs>
-  <rect width="1280" height="920" fill="#f3f8f7"/>
-
-  <!-- 图层 3：文字层 -->
-  <g id="layer-text">
-    
-    
-    
-    <text x="64" y="178" class="section">爆炸视图</text>
-    
-
-    <!-- 部件标签 -->
-    <text x="440" y="268" class="label">刀头总成</text>
-    
-
-    <text x="440" y="340" class="label">机身顶部金属座与触点</text>
-    
-
-    <text x="440" y="440" class="label">两组白色支架＋中央传动件</text>
-    
-
-    <text x="440" y="560" class="label">主板正反双面</text>
-    
-
-    <text x="440" y="646" class="label">软包电芯（铝塑膜）</text>
-    
-
-    <text x="440" y="726" class="label">内衬壳 ABS+TPU</text>
-    
-
-    <text x="440" y="800" class="label">底盖金属板＋4 螺丝</text>
-    
-
-    <!-- 右栏 -->
-    <text x="814" y="178" class="section">装配顺序</text>
-    
-  </g>
-
-  <!-- 图层 1：零件层（七层，自上而下） -->
+  <rect id="background" x="0" y="0" width="1280" height="920" fill="#FFFFFF"/>
   <g id="layer-parts">
-    <!-- 1 刀头总成 -->
-    <rect x="120" y="238" width="300" height="74" rx="14" fill="#f0f3ef" class="outline"/>
-    <rect x="132" y="248" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
-    <rect x="132" y="268" width="276" height="12" rx="5" fill="url(#gold)" stroke="#b9862c"/>
-    <rect x="132" y="284" width="276" height="16" rx="6" fill="url(#mesh)" stroke="#8fb0b6"/>
-
-    <!-- 2 顶部金属座 -->
-    <rect x="150" y="318" width="240" height="56" rx="10" fill="#cfd8d6" class="outline"/>
-    <rect x="186" y="334" width="34" height="24" rx="4" fill="#8fa3a0"/>
-    <rect x="320" y="334" width="34" height="24" rx="4" fill="#8fa3a0"/>
-    <circle cx="176" cy="360" r="4" fill="#5b6f6c"/><circle cx="364" cy="360" r="4" fill="#5b6f6c"/>
-    <circle cx="176" cy="332" r="4" fill="#5b6f6c"/><circle cx="364" cy="332" r="4" fill="#5b6f6c"/>
-
-    <!-- 3 驱动支架与传动件 -->
-    <rect x="160" y="410" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
-    <rect x="310" y="410" width="70" height="62" rx="8" fill="#f2f4f2" class="outline"/>
-    <rect x="246" y="422" width="48" height="40" rx="6" fill="#3f565d" class="outline"/>
-    <path d="M256 432v20M270 432v20M284 432v20" stroke="#9fb7bb" stroke-width="3"/>
-
-    <!-- 4 主板 -->
-    <rect x="164" y="524" width="212" height="66" rx="8" fill="#1f3338" class="outline"/>
-    <rect x="196" y="546" width="40" height="22" rx="4" fill="#6f8483"/>
-    <circle cx="262" cy="556" r="9" fill="#c9d3d1"/>
-
-    <!-- 5 电芯 -->
-    <rect x="176" y="612" width="188" height="52" rx="10" fill="#2f464c" class="outline"/>
-    <rect x="188" y="622" width="164" height="10" rx="4" fill="#7a8b8a"/>
-
-    <!-- 6 内衬壳 -->
-    <rect x="152" y="690" width="236" height="40" rx="8" fill="#e7ece9" stroke="#2c555d" stroke-width="2"/>
-    
-
-    <!-- 7 底盖 -->
-    <rect x="150" y="756" width="240" height="48" rx="8" fill="#c9d3d1" class="outline"/>
-    <circle cx="176" cy="780" r="5" fill="#6b7d7a"/><circle cx="364" cy="780" r="5" fill="#6b7d7a"/>
-    <circle cx="206" cy="768" r="5" fill="#6b7d7a"/><circle cx="334" cy="768" r="5" fill="#6b7d7a"/>
-  </g>
-
-  <!-- 图层 2：标线层 -->
-  <g id="layer-leaders">
-    <g class="leader">
-      <path d="M270 318v-14" marker-end="url(#arrow)"/>
-      <path d="M270 410v-14" marker-end="url(#arrow)"/>
-      <path d="M270 524v-14" marker-end="url(#arrow)"/>
-      <path d="M270 612v-14" marker-end="url(#arrow)"/>
-      <path d="M270 690v-14" marker-end="url(#arrow)"/>
-      <path d="M270 756v-14" marker-end="url(#arrow)"/>
+    <g id="cutting-head" transform="translate(519 140.97)">
+      <g transform="scale(1 .81)">
+        <path d="M-163.18,-31.01 Q-169.48,-18.27 -142.2,-15.33 L142.2,15.33 Q169.48,18.27 175.78,5.53 L191.98,-27.23 L191.98,-3.34 L175.78,29.42 Q169.48,42.16 142.2,39.23 L-142.2,8.56 Q-169.48,5.62 -163.18,-7.11 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-146,0 H146 Q174,0 174,28 V100 Q174,128 146,128 H-146 Q-174,128 -174,100 V28 Q-174,0 -146,0 Z" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-159" y="10" width="318" height="108" rx="20" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-150" y="13" width="300" height="18" rx="8" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-135" y="15" width="270" height="14" rx="5" fill="url(#foil-grid)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-131,27 H131" fill="none" stroke="rgb(213,213,213)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-150" y="55" width="300" height="18" rx="8" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-135" y="57" width="270" height="14" rx="5" fill="url(#foil-grid)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-131,69 H131" fill="none" stroke="rgb(213,213,213)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-150" y="97" width="300" height="18" rx="8" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-135" y="99" width="270" height="14" rx="5" fill="url(#foil-grid)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-131,111 H131" fill="none" stroke="rgb(213,213,213)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-150" y="34" width="300" height="17" rx="3" fill="#B45309" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-133,35 v5.61 m0,4.44 v4.93 M-127,35 v5.61 m0,4.44 v4.93 M-121,35 v5.61 m0,4.44 v4.93 M-115,35 v5.61 m0,4.44 v4.93 M-109,35 v5.61 m0,4.44 v4.93 M-103,35 v5.61 m0,4.44 v4.93 M-97,35 v5.61 m0,4.44 v4.93 M-91,35 v5.61 m0,4.44 v4.93 M-85,35 v5.61 m0,4.44 v4.93 M-79,35 v5.61 m0,4.44 v4.93 M-73,35 v5.61 m0,4.44 v4.93 M-67,35 v5.61 m0,4.44 v4.93 M-61,35 v5.61 m0,4.44 v4.93 M-55,35 v5.61 m0,4.44 v4.93 M-49,35 v5.61 m0,4.44 v4.93 M-43,35 v5.61 m0,4.44 v4.93 M-37,35 v5.61 m0,4.44 v4.93 M-31,35 v5.61 m0,4.44 v4.93 M-25,35 v5.61 m0,4.44 v4.93 M-19,35 v5.61 m0,4.44 v4.93 M-13,35 v5.61 m0,4.44 v4.93 M-7,35 v5.61 m0,4.44 v4.93 M-1,35 v5.61 m0,4.44 v4.93 M5,35 v5.61 m0,4.44 v4.93 M11,35 v5.61 m0,4.44 v4.93 M17,35 v5.61 m0,4.44 v4.93 M23,35 v5.61 m0,4.44 v4.93 M29,35 v5.61 m0,4.44 v4.93 M35,35 v5.61 m0,4.44 v4.93 M41,35 v5.61 m0,4.44 v4.93 M47,35 v5.61 m0,4.44 v4.93 M53,35 v5.61 m0,4.44 v4.93 M59,35 v5.61 m0,4.44 v4.93 M65,35 v5.61 m0,4.44 v4.93 M71,35 v5.61 m0,4.44 v4.93 M77,35 v5.61 m0,4.44 v4.93 M83,35 v5.61 m0,4.44 v4.93 M89,35 v5.61 m0,4.44 v4.93 M95,35 v5.61 m0,4.44 v4.93 M101,35 v5.61 m0,4.44 v4.93 M107,35 v5.61 m0,4.44 v4.93 M113,35 v5.61 m0,4.44 v4.93 M119,35 v5.61 m0,4.44 v4.93 M125,35 v5.61 m0,4.44 v4.93 M131,35 v5.61 m0,4.44 v4.93 M137,35 v5.61 m0,4.44 v4.93" fill="none" stroke="rgb(245,245,245)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-150" y="76" width="300" height="17" rx="3" fill="#B45309" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-133,77 v5.61 m0,4.44 v4.93 M-127,77 v5.61 m0,4.44 v4.93 M-121,77 v5.61 m0,4.44 v4.93 M-115,77 v5.61 m0,4.44 v4.93 M-109,77 v5.61 m0,4.44 v4.93 M-103,77 v5.61 m0,4.44 v4.93 M-97,77 v5.61 m0,4.44 v4.93 M-91,77 v5.61 m0,4.44 v4.93 M-85,77 v5.61 m0,4.44 v4.93 M-79,77 v5.61 m0,4.44 v4.93 M-73,77 v5.61 m0,4.44 v4.93 M-67,77 v5.61 m0,4.44 v4.93 M-61,77 v5.61 m0,4.44 v4.93 M-55,77 v5.61 m0,4.44 v4.93 M-49,77 v5.61 m0,4.44 v4.93 M-43,77 v5.61 m0,4.44 v4.93 M-37,77 v5.61 m0,4.44 v4.93 M-31,77 v5.61 m0,4.44 v4.93 M-25,77 v5.61 m0,4.44 v4.93 M-19,77 v5.61 m0,4.44 v4.93 M-13,77 v5.61 m0,4.44 v4.93 M-7,77 v5.61 m0,4.44 v4.93 M-1,77 v5.61 m0,4.44 v4.93 M5,77 v5.61 m0,4.44 v4.93 M11,77 v5.61 m0,4.44 v4.93 M17,77 v5.61 m0,4.44 v4.93 M23,77 v5.61 m0,4.44 v4.93 M29,77 v5.61 m0,4.44 v4.93 M35,77 v5.61 m0,4.44 v4.93 M41,77 v5.61 m0,4.44 v4.93 M47,77 v5.61 m0,4.44 v4.93 M53,77 v5.61 m0,4.44 v4.93 M59,77 v5.61 m0,4.44 v4.93 M65,77 v5.61 m0,4.44 v4.93 M71,77 v5.61 m0,4.44 v4.93 M77,77 v5.61 m0,4.44 v4.93 M83,77 v5.61 m0,4.44 v4.93 M89,77 v5.61 m0,4.44 v4.93 M95,77 v5.61 m0,4.44 v4.93 M101,77 v5.61 m0,4.44 v4.93 M107,77 v5.61 m0,4.44 v4.93 M113,77 v5.61 m0,4.44 v4.93 M119,77 v5.61 m0,4.44 v4.93 M125,77 v5.61 m0,4.44 v4.93 M131,77 v5.61 m0,4.44 v4.93 M137,77 v5.61 m0,4.44 v4.93" fill="none" stroke="rgb(245,245,245)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
     </g>
-    <!-- 推断：走线与线圈连接 -->
-    
-    
-    
-    
-    
-    
+    <g id="top-seat" transform="translate(519 257.36)">
+      <g transform="scale(1 .81)">
+        <path d="M-153.21,-30.41 Q-159.74,-17.22 -131.49,-14.17 L131.49,14.17 Q159.74,17.22 166.26,4.02 L177.06,-17.82 L177.06,-5.43 L166.26,16.41 Q159.74,29.61 131.49,26.56 L-131.49,-1.78 Q-159.74,-4.83 -153.21,-18.02 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-135,0 H135 Q164,0 164,29 V77 Q164,106 135,106 H-135 Q-164,106 -164,77 V29 Q-164,0 -135,0 Z" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-66" y="12" width="132" height="80" rx="21" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-52" y="19" width="104" height="28" rx="15" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-28" y="25" width="56" height="16" rx="8" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-6" y="26" width="12" height="14" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-52" y="55" width="104" height="28" rx="15" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-28" y="61" width="56" height="16" rx="8" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-6" y="62" width="12" height="14" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-138" y="34" width="13" height="34" rx="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="125" y="34" width="13" height="34" rx="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-106" y="35" width="17" height="32" rx="4" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="89" y="35" width="17" height="32" rx="4" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-121" cy="20" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-123.5,20 h5 M-121,16.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          <circle cx="-121" cy="84" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-123.5,84 h5 M-121,80.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          <circle cx="121" cy="20" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M118.5,20 h5 M121,16.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          <circle cx="121" cy="84" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M118.5,84 h5 M121,80.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
+    <g id="drive" transform="translate(519 360.95)">
+      <g transform="scale(1 .81)">
+        <path d="M-149.99,-28.63 Q-155.84,-16.8 -130.52,-14.07 L130.52,14.07 Q155.84,16.8 161.69,4.97 L172.49,-16.87 L172.49,5.25 L161.69,27.09 Q155.84,38.92 130.52,36.2 L-130.52,8.05 Q-155.84,5.32 -149.99,-6.51 Z" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-134,0 H134 Q160,0 160,26 V74 Q160,100 134,100 H-134 Q-160,100 -160,74 V26 Q-160,0 -134,0 Z" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-142" y="11" width="284" height="78" rx="16" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-136" y="14" width="272" height="16" rx="4" fill="rgb(150,150,150)" stroke="rgb(76,76,76)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-136" y="71" width="272" height="16" rx="4" fill="rgb(150,150,150)" stroke="rgb(76,76,76)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M-103.61,-20.75 Q-104.74,-18.48 -99.87,-17.95 L-67.73,-14.49 Q-62.86,-13.96 -61.73,-16.24 L-48.23,-43.54 L-48.23,-28.49 L-61.73,-1.19 Q-62.86,1.08 -67.73,0.55 L-99.87,-2.91 Q-104.74,-3.44 -103.61,-5.71 Z" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-106,15 H-73 Q-68,15 -68,20 V80 Q-68,85 -73,85 H-106 Q-111,85 -111,80 V20 Q-111,15 -106,15 Z" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-121" y="34" width="63" height="31" rx="6" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-102" y="19" width="24" height="62" rx="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-97" y="38" width="14" height="25" rx="3" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M70.73,-1.96 Q69.61,0.31 74.48,0.84 L106.62,4.3 Q111.49,4.83 112.61,2.55 L126.11,-24.74 L126.11,-9.7 L112.61,17.6 Q111.49,19.88 106.62,19.35 L74.48,15.88 Q69.61,15.36 70.73,13.09 Z" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M73,15 H106 Q111,15 111,20 V80 Q111,85 106,85 H73 Q68,85 68,80 V20 Q68,15 73,15 Z" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="58" y="34" width="63" height="31" rx="6" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="77" y="19" width="24" height="62" rx="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="82" y="38" width="14" height="25" rx="3" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M-51.24,-20.86 Q-53.49,-16.31 -43.75,-15.26 L53.65,-4.76 Q63.39,-3.71 65.64,-8.26 L73.74,-24.64 L73.74,-11.37 L65.64,5.01 Q63.39,9.57 53.65,8.52 L-43.75,-1.98 Q-53.49,-3.03 -51.24,-7.58 Z" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-50,22 H50 Q60,22 60,32 V68 Q60,78 50,78 H-50 Q-60,78 -60,68 V32 Q-60,22 -50,22 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-36" y="7" width="72" height="86" rx="15" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-32" y="31" width="64" height="41" rx="16" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="0" cy="51" r="14" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="0" cy="51" r="6" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-43" cy="25" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-45.5,25 h5 M-43,21.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+          <circle cx="43" cy="77" r="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M40.5,77 h5 M43,73.6 v6.800000000000001" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
+    <g id="circuit-board" transform="translate(519 472.01)">
+      <g transform="scale(1 .81)">
+        <g transform="matrix(.974 .105 .225 -.455 0 5.31)">
+          <path d="M-152,17 L-136,2 H125 Q149,2 149,19 V30 H159 V75 H148 V91 Q148,99 139,99 H-140 Q-153,99 -153,85 V69 H-161 V30 H-152 Z" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-152,17 L-136,2 H125 Q149,2 149,19 V30 H159 V75 H148 V91 Q148,99 139,99 H-140 Q-153,99 -153,85 V69 H-161 V30 H-152 Z" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-44" y="37" width="88" height="28" rx="13" fill="rgb(35,35,35)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-34" y="42" width="68" height="18" rx="8" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-27" y="46" width="54" height="10" rx="5" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-91" y="31" width="31" height="26" rx="3" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="62" y="40" width="33" height="25" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-120" y="67" width="39" height="23" rx="4" fill="rgb(35,35,35)" stroke="rgb(213,213,213)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="74" y="72" width="39" height="18" rx="3" fill="rgb(35,35,35)" stroke="rgb(213,213,213)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="39" y="77" width="23" height="12" rx="3" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-25" y="76" width="29" height="13" rx="3" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-135" cy="20" r="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="134" cy="19" r="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-136" cy="76" r="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="132" cy="76" r="4" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-116" y="15" width="18" height="8" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-88" y="17" width="13" height="7" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-67" y="14" width="14" height="13" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-41" y="10" width="8" height="9" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-27" y="10" width="8" height="9" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-13" y="13" width="12" height="6" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="12" y="14" width="16" height="10" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="37" y="19" width="10" height="14" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="57" y="17" width="7" height="8" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="69" y="16" width="7" height="8" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="81" y="15" width="7" height="8" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="93" y="14" width="19" height="13" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="113" y="40" width="17" height="8" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="113" y="56" width="21" height="7" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-127" y="38" width="9" height="15" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-114" y="37" width="8" height="7" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-114" y="48" width="8" height="7" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-99" y="63" width="11" height="6" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-64" y="71" width="7" height="11" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-51" y="69" width="7" height="11" rx="1" fill="rgb(213,213,213)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
+    <g id="battery" transform="translate(519 564.5)">
+      <g transform="scale(1 .81)">
+        <path d="M-131.79,-21.88 Q-134.71,-15.96 -122.05,-14.59 L123.4,11.86 Q136.06,13.23 138.99,7.31 L152.26,-19.53 L152.26,2.59 L138.99,29.44 Q136.06,35.35 123.4,33.99 L-122.05,7.53 Q-134.71,6.17 -131.79,0.25 Z" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-126,3 H126 Q139,3 139,16 V75 Q139,88 126,88 H-126 Q-139,88 -139,75 V16 Q-139,3 -126,3 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-131" y="9" width="262" height="73" rx="10" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-119" y="14" width="237" height="62" rx="8" fill="rgb(245,245,245)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-116" y="20" width="19" height="51" rx="4" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="104" y="18" width="19" height="54" rx="4" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="122" y="29" width="26" height="33" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="143" y="33" width="10" height="7" rx="2" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="143" y="50" width="10" height="7" rx="2" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 0 .885 0.68 -1.36)">
+          <path d="M-119,13 H116 Q126,13 129,8" fill="none" stroke="rgb(76,76,76)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
+    <g id="liner" transform="translate(519 680.12)">
+      <g transform="scale(1 .81)">
+        <path d="M-161.3,-32.73 Q-168.5,-18.16 -137.33,-14.8 L137.33,14.8 Q168.5,18.16 175.7,3.6 L186.95,-19.15 L186.95,28.64 L175.7,51.39 Q168.5,65.95 137.33,62.59 L-137.33,32.98 Q-168.5,29.62 -161.3,15.06 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-141,0 H141 Q173,0 173,32 V82 Q173,114 141,114 H-141 Q-173,114 -173,82 V32 Q-173,0 -141,0 Z" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-154" y="13" width="308" height="88" rx="23" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-135" y="22" width="270" height="70" rx="16" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-98" y="34" width="196" height="45" rx="10" fill="rgb(35,35,35)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-154" y="42" width="25" height="30" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="128" y="42" width="25" height="30" rx="4" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 0 .885 0 -0)">
+          <path d="M-138,24 H138 M-123,25 v16 M123,25 v16" fill="none" stroke="rgb(213,213,213)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <circle cx="-132" cy="22" r="6" fill="rgb(76,76,76)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-132" cy="91" r="6" fill="rgb(76,76,76)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="132" cy="22" r="6" fill="rgb(76,76,76)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="132" cy="91" r="6" fill="rgb(76,76,76)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
+    <g id="base-cover" transform="translate(519 814.38)">
+      <g transform="scale(1 .81)">
+        <path d="M-152.99,-30.87 Q-159.74,-17.22 -130.52,-14.07 L130.52,14.07 Q159.74,17.22 166.49,3.57 L176.16,-16 L176.16,-5.38 L166.49,14.19 Q159.74,27.84 130.52,24.69 L-130.52,-3.45 Q-159.74,-6.6 -152.99,-20.25 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <path d="M-134,0 H134 Q164,0 164,30 V73 Q164,103 134,103 H-134 Q-164,103 -164,73 V30 Q-164,0 -134,0 Z" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <rect x="-148" y="10" width="296" height="83" rx="22" fill="rgb(245,245,245)" stroke="rgb(150,150,150)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-43" y="18" width="86" height="28" rx="13" fill="rgb(150,150,150)" stroke="rgb(76,76,76)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-43" y="55" width="86" height="28" rx="13" fill="rgb(150,150,150)" stroke="rgb(76,76,76)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="-116" y="42" width="37" height="17" rx="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <rect x="79" y="42" width="37" height="17" rx="5" fill="rgb(213,213,213)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-116" cy="24" r="5" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="-116" cy="79" r="5" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="116" cy="24" r="5" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <circle cx="116" cy="79" r="5" fill="rgb(76,76,76)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M-181.91,-26.31 v15 l3,5 3,-5 v-15 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <path d="M-181.91,-20.31 l6,2 m-6,3 l6,2" fill="none" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <circle cx="-189" cy="23" r="8" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-193.0,23 h8 M-189,17.56 v10.88" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M-172.24,-45.88 v15 l3,5 3,-5 v-15 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <path d="M-172.24,-39.88 l6,2 m-6,3 l6,2" fill="none" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <circle cx="-189" cy="66" r="8" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M-193.0,66 h8 M-189,60.56 v10.88" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M181.39,12.86 v15 l3,5 3,-5 v-15 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <path d="M181.39,18.86 l6,2 m-6,3 l6,2" fill="none" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <circle cx="184" cy="23" r="8" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M180.0,23 h8 M184,17.56 v10.88" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+        <path d="M191.07,-6.71 v15 l3,5 3,-5 v-15 Z" fill="rgb(150,150,150)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+        <path d="M191.07,-0.71 l6,2 m-6,3 l6,2" fill="none" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        <g transform="matrix(.974 .105 .225 -.455 0 0)">
+          <circle cx="184" cy="66" r="8" fill="rgb(245,245,245)" stroke="rgb(35,35,35)" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+          <path d="M180.0,66 h8 M184,60.56 v10.88" fill="rgb(76,76,76)" stroke="rgb(76,76,76)" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+        </g>
+      </g>
+    </g>
   </g>
-
-  <!-- 右栏装配顺序（属文字层内容，独立成组便于改） -->
-  <g id="layer-steps">
-    <circle cx="826" cy="248" r="16" fill="#2f7d7a"/><text x="818" y="255" class="stepno">1</text>
-    <text x="856" y="244" class="label">底盖朝下放平</text>
-    
-
-    <circle cx="826" cy="318" r="16" fill="#2f7d7a"/><text x="818" y="325" class="stepno">2</text>
-    <text x="856" y="314" class="label">放内衬壳 ABS+TPU</text>
-    
-
-    <circle cx="826" cy="388" r="16" fill="#2f7d7a"/><text x="818" y="395" class="stepno">3</text>
-    <text x="856" y="384" class="label">装主板，口朝底盖</text>
-    
-
-    <circle cx="826" cy="458" r="16" fill="#2f7d7a"/><text x="818" y="465" class="stepno">4</text>
-    <text x="856" y="454" class="label">放电芯与泡棉</text>
-    
-
-    <circle cx="826" cy="528" r="16" fill="#2f7d7a"/><text x="818" y="535" class="stepno">5</text>
-    <text x="856" y="524" class="label">扣两组白支架，插中央传动件</text>
-    
-
-    <circle cx="826" cy="598" r="16" fill="#2f7d7a"/><text x="818" y="605" class="stepno">6</text>
-    <text x="856" y="594" class="label">装顶部金属座，拧 4 颗螺丝</text>
-    
-
-    <circle cx="826" cy="668" r="16" fill="#2f7d7a"/><text x="818" y="675" class="stepno">7</text>
-    <text x="856" y="664" class="label">扣刀头总成</text>
-    
-
-    <path d="M826 684v46" class="leader" marker-end="url(#arrow)"/>
-    
-    
+  <g id="layer-leaders">
+    <path d="M672.44,165.87 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="672.44" cy="165.87" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M673.87,273 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="673.87" cy="273" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M668.1,381.94 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="668.1" cy="381.94" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M677.62,474.81 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="677.62" cy="474.81" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M667.43,561.43 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="667.43" cy="561.43" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M680.91,707.46 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="680.91" cy="707.46" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+    <path d="M703.39,825.14 H803" fill="none" stroke="#6B6B6B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+    <circle cx="703.39" cy="825.14" r="2.5" fill="rgb(35,35,35)" stroke="none" stroke-width="1.6" vector-effect="non-scaling-stroke"/>
+  </g>
+  <g id="layer-text" fill="#2B2B2B" font-family="PingFang SC, Heiti SC, sans-serif" font-size="21" font-weight="400" letter-spacing=".65">
+    <text x="819" y="172.87">刀头总成</text>
+    <text x="819" y="280">顶座与触点</text>
+    <text x="819" y="388.94">支架与传动</text>
+    <text x="819" y="481.81">主电路板</text>
+    <text x="819" y="568.43">软包电芯</text>
+    <text x="819" y="714.46">内衬壳</text>
+    <text x="819" y="832.14">底盖与螺丝</text>
   </g>
 </svg>
