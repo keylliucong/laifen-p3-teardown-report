@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2000" height="1000"
+     viewBox="0 0 2000 1000" role="img" aria-labelledby="title">
+  <title id="title">1901至2026年剃须刀形态、驱动、刀头与电气四轨时间线</title>
+  <rect width="2000" height="1000" fill="#FFFFFF"/>
+  <g font-family="PingFang SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif"
+     text-anchor="middle" fill="#293b40">
+    <g class="track">
+      <rect x="30" y="38" width="1940" height="189" rx="10" fill="#FFFFFF" stroke="#c4cecd" stroke-width="2"/>
+      <text x="99" y="172" font-size="25" font-weight="700">形态</text>
+      <path d="M170 91H1945" stroke="#829097" stroke-width="2"/>
+      <g class="node" data-year="1901/1903">
+        <path d="M289 91V115" stroke="#52616a" stroke-width="2"/>
+        <circle cx="289" cy="91" r="6" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <rect x="170" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <text class="year" x="289" y="152" font-size="20" font-weight="700" fill="#52616a">1901/1903</text>
+        <text class="keyword" x="289" y="177" font-size="12"><tspan x="289">吉列安全剃刀</tspan></text>
+      </g>
+      <g class="node" data-year="1931">
+        <path d="M545 91V115" stroke="#52616a" stroke-width="2"/>
+        <circle cx="545" cy="91" r="6" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <rect x="426" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <text class="year" x="545" y="152" font-size="20" font-weight="700" fill="#52616a">1931</text>
+        <text class="keyword" x="545" y="177" font-size="12"><tspan x="545">Schick 电动干剃</tspan></text>
+      </g>
+      <g class="node" data-year="1955">
+        <path d="M801 91V115" stroke="#265683" stroke-width="2"/>
+        <circle cx="801" cy="91" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="682" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="801" y="152" font-size="20" font-weight="700" fill="#265683">1955</text>
+        <text class="keyword" x="801" y="177" font-size="12"><tspan x="801">松下往复式</tspan></text>
+      </g>
+      <g class="node" data-year="2020/2023">
+        <path d="M1057 91V115" stroke="#985325" stroke-width="2"/>
+        <circle cx="1057" cy="91" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="938" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1057" y="152" font-size="20" font-weight="700" fill="#985325">2020/2023</text>
+        <text class="keyword" x="1057" y="177" font-size="12"><tspan x="1057">有色创立／合金机</tspan></text>
+      </g>
+      <g class="node" data-year="2023">
+        <path d="M1313 91V115" stroke="#265683" stroke-width="2"/>
+        <circle cx="1313" cy="91" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="1194" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1313" y="152" font-size="20" font-weight="700" fill="#265683">2023</text>
+        <text class="keyword" x="1313" y="177" font-size="12"><tspan x="1313">松下掌上五列</tspan></text>
+      </g>
+      <g class="node" data-year="2024">
+        <path d="M1569 91V115" stroke="#985325" stroke-width="2"/>
+        <circle cx="1569" cy="91" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="1450" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1569" y="152" font-size="20" font-weight="700" fill="#985325">2024</text>
+        <text class="keyword" x="1569" y="177" font-size="12"><tspan x="1569">有色合金小方机</tspan></text>
+      </g>
+      <g class="node" data-year="2026">
+        <path d="M1825 91V115" stroke="#265683" stroke-width="2"/>
+        <circle cx="1825" cy="91" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="1706" y="115" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1825" y="152" font-size="20" font-weight="700" fill="#265683">2026</text>
+        <text class="keyword" x="1825" y="177" font-size="12"><tspan x="1825">松下掌上六列</tspan></text>
+      </g>
+    </g>
+    <g class="track">
+      <rect x="30" y="283" width="1940" height="189" rx="10" fill="#FFFFFF" stroke="#c4cecd" stroke-width="2"/>
+      <text x="99" y="417" font-size="25" font-weight="700">驱动</text>
+      <path d="M170 336H1945" stroke="#829097" stroke-width="2"/>
+      <g class="node" data-year="1928/1930">
+        <path d="M289 336V360" stroke="#52616a" stroke-width="2"/>
+        <circle cx="289" cy="336" r="6" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <rect x="170" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <text class="year" x="289" y="397" font-size="20" font-weight="700" fill="#52616a">1928/1930</text>
+        <text class="keyword" x="289" y="422" font-size="12"><tspan x="289">旋转转往复</tspan></text>
+      </g>
+      <g class="node" data-year="1939">
+        <path d="M545 336V360" stroke="#187465" stroke-width="2"/>
+        <circle cx="545" cy="336" r="6" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <rect x="426" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <text class="year" x="545" y="397" font-size="20" font-weight="700" fill="#187465">1939</text>
+        <text class="keyword" x="545" y="422" font-size="12"><tspan x="545">飞利浦旋转内刀</tspan></text>
+      </g>
+      <g class="node" data-year="1969">
+        <path d="M801 336V360" stroke="#265683" stroke-width="2"/>
+        <circle cx="801" cy="336" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="682" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="801" y="397" font-size="20" font-weight="700" fill="#265683">1969</text>
+        <text class="keyword" x="801" y="422" font-size="12"><tspan x="801">盘式换向电机</tspan></text>
+      </g>
+      <g class="node" data-year="1995">
+        <path d="M1057 336V360" stroke="#265683" stroke-width="2"/>
+        <circle cx="1057" cy="336" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="938" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1057" y="397" font-size="20" font-weight="700" fill="#265683">1995</text>
+        <text class="keyword" x="1057" y="422" font-size="12"><tspan x="1057">松下线性直驱</tspan></text>
+      </g>
+      <g class="node" data-year="2013">
+        <path d="M1313 336V360" stroke="#265683" stroke-width="2"/>
+        <circle cx="1313" cy="336" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="1194" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1313" y="397" font-size="20" font-weight="700" fill="#265683">2013</text>
+        <text class="keyword" x="1313" y="422" font-size="12"><tspan x="1313">胡须负载调速</tspan></text>
+      </g>
+      <g class="node" data-year="2024/2025">
+        <path d="M1569 336V360" stroke="#985325" stroke-width="2"/>
+        <circle cx="1569" cy="336" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="1450" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1569" y="397" font-size="20" font-weight="700" fill="#985325">2024/2025</text>
+        <text class="keyword" x="1569" y="422" font-size="12"><tspan x="1569">双组反向专利</tspan></text>
+      </g>
+      <g class="node" data-year="2025">
+        <path d="M1825 336V360" stroke="#985325" stroke-width="2"/>
+        <circle cx="1825" cy="336" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="1706" y="360" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1825" y="397" font-size="20" font-weight="700" fill="#985325">2025</text>
+        <text class="keyword" x="1825" y="422" font-size="12"><tspan x="1825">振幅反馈专利</tspan></text>
+      </g>
+    </g>
+    <g class="track">
+      <rect x="30" y="528" width="1940" height="189" rx="10" fill="#FFFFFF" stroke="#c4cecd" stroke-width="2"/>
+      <text x="99" y="662" font-size="25" font-weight="700">刀头</text>
+      <path d="M170 581H1945" stroke="#829097" stroke-width="2"/>
+      <g class="node" data-year="1934 前后">
+        <path d="M289 581V605" stroke="#52616a" stroke-width="2"/>
+        <circle cx="289" cy="581" r="6" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <rect x="170" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#52616a" stroke-width="2"/>
+        <text class="year" x="289" y="642" font-size="20" font-weight="700" fill="#52616a">1934 前后</text>
+        <text class="keyword" x="289" y="667" font-size="12"><tspan x="289">单头干剃机</tspan></text>
+      </g>
+      <g class="node" data-year="1950">
+        <path d="M545 581V605" stroke="#795078" stroke-width="2"/>
+        <circle cx="545" cy="581" r="6" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <rect x="426" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <text class="year" x="545" y="642" font-size="20" font-weight="700" fill="#795078">1950</text>
+        <text class="keyword" x="545" y="667" font-size="12"><tspan x="545">博朗薄刀网</tspan></text>
+      </g>
+      <g class="node" data-year="1956/1966">
+        <path d="M801 581V605" stroke="#187465" stroke-width="2"/>
+        <circle cx="801" cy="581" r="6" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <rect x="682" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <text class="year" x="801" y="642" font-size="20" font-weight="700" fill="#187465">1956/1966</text>
+        <text class="keyword" x="801" y="667" font-size="12"><tspan x="801">飞利浦三头机</tspan></text>
+      </g>
+      <g class="node" data-year="1974">
+        <path d="M1057 581V605" stroke="#265683" stroke-width="2"/>
+        <circle cx="1057" cy="581" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="938" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1057" y="642" font-size="20" font-weight="700" fill="#265683">1974</text>
+        <text class="keyword" x="1057" y="667" font-size="12"><tspan x="1057">外刃微细冲压</tspan></text>
+      </g>
+      <g class="node" data-year="1992/1998">
+        <path d="M1313 581V605" stroke="#795078" stroke-width="2"/>
+        <circle cx="1313" cy="581" r="6" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <rect x="1194" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <text class="year" x="1313" y="642" font-size="20" font-weight="700" fill="#795078">1992/1998</text>
+        <text class="keyword" x="1313" y="667" font-size="12"><tspan x="1313">弧网电铸专利</tspan></text>
+      </g>
+      <g class="node" data-year="2011">
+        <path d="M1569 581V605" stroke="#265683" stroke-width="2"/>
+        <circle cx="1569" cy="581" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="1450" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1569" y="642" font-size="20" font-weight="700" fill="#265683">2011</text>
+        <text class="keyword" x="1569" y="667" font-size="12"><tspan x="1569">松下五刀列</tspan></text>
+      </g>
+      <g class="node" data-year="2025">
+        <path d="M1825 581V605" stroke="#985325" stroke-width="2"/>
+        <circle cx="1825" cy="581" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="1706" y="605" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1825" y="642" font-size="20" font-weight="700" fill="#985325">2025</text>
+        <text class="keyword" x="1825" y="667" font-size="12"><tspan x="1825">徕芬电铸薄网</tspan></text>
+      </g>
+    </g>
+    <g class="track">
+      <rect x="30" y="773" width="1940" height="189" rx="10" fill="#FFFFFF" stroke="#c4cecd" stroke-width="2"/>
+      <text x="99" y="907" font-size="25" font-weight="700">电气</text>
+      <path d="M170 826H1945" stroke="#829097" stroke-width="2"/>
+      <g class="node" data-year="1961">
+        <path d="M289 826V850" stroke="#265683" stroke-width="2"/>
+        <circle cx="289" cy="826" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="170" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="289" y="887" font-size="20" font-weight="700" fill="#265683">1961</text>
+        <text class="keyword" x="289" y="912" font-size="12"><tspan x="289">试用镍镉电芯</tspan></text>
+      </g>
+      <g class="node" data-year="1981">
+        <path d="M545 826V850" stroke="#265683" stroke-width="2"/>
+        <circle cx="545" cy="826" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="426" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="545" y="887" font-size="20" font-weight="700" fill="#265683">1981</text>
+        <text class="keyword" x="545" y="912" font-size="12"><tspan x="545">可水洗与湿剃</tspan></text>
+      </g>
+      <g class="node" data-year="1999">
+        <path d="M801 826V850" stroke="#795078" stroke-width="2"/>
+        <circle cx="801" cy="826" r="6" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <rect x="682" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#795078" stroke-width="2"/>
+        <text class="year" x="801" y="887" font-size="20" font-weight="700" fill="#795078">1999</text>
+        <text class="keyword" x="801" y="912" font-size="12"><tspan x="801">清洁充电座</tspan></text>
+      </g>
+      <g class="node" data-year="2002">
+        <path d="M1057 826V850" stroke="#187465" stroke-width="2"/>
+        <circle cx="1057" cy="826" r="6" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <rect x="938" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <text class="year" x="1057" y="887" font-size="20" font-weight="700" fill="#187465">2002</text>
+        <text class="keyword" x="1057" y="912" font-size="12"><tspan x="1057">镍氢锂电并列</tspan></text>
+      </g>
+      <g class="node" data-year="2018">
+        <path d="M1313 826V850" stroke="#187465" stroke-width="2"/>
+        <circle cx="1313" cy="826" r="6" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <rect x="1194" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#187465" stroke-width="2"/>
+        <text class="year" x="1313" y="887" font-size="20" font-weight="700" fill="#187465">2018</text>
+        <text class="keyword" x="1313" y="912" font-size="12"><tspan x="1313">Qi 无线充</tspan></text>
+      </g>
+      <g class="node" data-year="2023">
+        <path d="M1569 826V850" stroke="#265683" stroke-width="2"/>
+        <circle cx="1569" cy="826" r="6" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <rect x="1450" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#265683" stroke-width="2"/>
+        <text class="year" x="1569" y="887" font-size="20" font-weight="700" fill="#265683">2023</text>
+        <text class="keyword" x="1569" y="912" font-size="12"><tspan x="1569">IPX7 与 USB-C</tspan></text>
+      </g>
+      <g class="node" data-year="2026">
+        <path d="M1825 826V850" stroke="#985325" stroke-width="2"/>
+        <circle cx="1825" cy="826" r="6" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <rect x="1706" y="850" width="238" height="91" rx="8" fill="#FFFFFF" stroke="#985325" stroke-width="2"/>
+        <text class="year" x="1825" y="887" font-size="20" font-weight="700" fill="#985325">2026</text>
+        <text class="keyword" x="1825" y="912" font-size="12"><tspan x="1825">飞科感应调动力</tspan></text>
+      </g>
+    </g>
+  </g>
+</svg>
