@@ -11,7 +11,7 @@
 </style></head>
 <body id="top"><header><div><h1>直线电机剃须刀</h1><p>面向结构、硬件和固件联合评审的技术调研 · 2026-12-03 证据截点</p></div></header><main>
 <div class="lead"><strong>立项判断</strong>　先用同一刀头做单组动磁基线，再做共架反向双组。只有在代表性胡须和按压力下，双组在同等剃净度、刀网温升和续航条件下显著降低握持振动，才值得增加配平和双路调校。若单组加低成本平衡结构达到同等表现，撤回双组优先。<span class="src">T3 · 工程判断。验证矩阵见<a href="#tests">测试表</a>，立项门见<a href="#actions">设计建议</a>。</span></div>
-<nav aria-label="目录"><strong>目录</strong><ol><li><a href="#market">概览与市场</a></li><li><a href="#physics">电机原理</a></li><li><a href="#types">技术方案分类</a></li><li><a href="#design">设计重点</a></li><li><a href="#failure">失效模式</a></li><li><a href="#compare">优缺点</a></li><li><a href="#patents">专利地图</a></li><li><a href="#papers">论文、标准与验证</a></li><li><a href="#reviews">用户评价</a></li><li><a href="#actions">设计建议</a></li></ol></nav>
+<nav aria-label="目录"><strong>目录</strong><ol><li><a href="#market">概览与市场</a></li><li><a href="#physics">电机原理</a></li><li><a href="#types">技术方案分类</a></li><li><a href="#design">设计重点</a></li><li><a href="#failure">失效模式</a></li><li><a href="#compare">优缺点</a></li><li><a href="#patents">专利地图</a></li><li><a href="#papers">论文、标准与验证</a></li><li><a href="#reviews">用户评价</a></li><li><a href="#actions">设计建议</a></li><li><a href="#stack">结构设计与堆叠</a></li></ol></nav>
 <aside class="principle-index" aria-labelledby="principle-index-title"><h2 id="principle-index-title">原理配图清单</h2><p class="principle-narrow">窄屏可在图内向左滑动，查看整张原理图。</p><ol><li><a href="#principle-1">传动链对比</a></li><li><a href="#principle-2">线圈与永磁体受力</a></li><li><a href="#principle-3">闭合与开式磁路</a></li><li><a href="#principle-4">气隙与磁阻</a></li><li><a href="#principle-5">电流反向与推力</a></li><li><a href="#principle-6">弹簧与质量谐振</a></li><li><a href="#principle-7">双组反向减振</a></li><li><a href="#principle-8">行程、频率和推力</a></li><li><a href="#principle-9">刀网剪切</a></li><li><a href="#principle-10">湿区与干区密封</a></li><li><a href="#principle-11">弹片疲劳</a></li></ol></aside>
 <p class="note">T1 对应厂商、标准或专利原文，仅证明其明示口径。T2 对应独立原测或多源交叉证据。T3 对应工程推断、假设、单条体验。型号数字为标称或型号标识。无发布日期的来源使用核对日。外部链接仅用于追溯，正文、图表及同目录原理图可断网阅读。</p>
 <section id="market"><h2>1. 概览与市场</h2>
@@ -229,5 +229,69 @@
 <tr><td>软件 · 观测</td><td>用光学位移校准反电势估计，电压、电流和温度同步采样。</td><td>若低速／过零失真无法区分掉幅与机械阻塞，加入位置传感器或缩小控制域。</td></tr>
 <tr><td>软件 · 双组调校</td><td>分别闭环振幅，跟踪相位误差，限制补偿电流与积分，端测保存每路标定系数。</td><td>换刀头、偏载和低电时仍能维持配平，且功耗满足原预算后再保留功能。</td></tr>
 </tbody></table></div></section>
+<section id="stack"><h2>11. 结构设计与堆叠</h2>
+<p><strong>包络按局部截面闭合。</strong>以徕芬 P3 标准版外形为基准。样机与拆机画面支持中央为电机、两侧为电芯、U 形 PCB 绕开中央机芯。电芯、电机和主板横向或高度方向错开，预算取各局部厚度链的最大值。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>、<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=96">拆机 01:36</a>、<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a>。</p>
+<nav aria-label="结构设计与堆叠目录"><ol><li><a href="#stack-1">外部尺寸与重量</a></li><li><a href="#stack-2">厚度预算</a></li><li><a href="#stack-3">堆叠剖面与空间分配</a></li><li><a href="#stack-4">关键尺寸链与公差</a></li><li><a href="#stack-5">装配顺序与可维修性</a></li><li><a href="#stack-6">尺寸缺口清单</a></li></ol></nav>
+<h3 id="stack-1">11.1 外部尺寸与重量</h3>
+<p>表中长轴按来源的高度或整机长轴处理。原轴序未核的有色保留来源次序，第三个数字不可直接当作实测厚度。保护盖、清洁座和包装须单列。整机外廓用于比较，不代表局部壁厚或机芯净空间。</p>
+<div class="table-wrap"><table><caption>整机包络和质量 · 尺寸以高／长 × 宽 × 厚表示</caption><thead><tr><th scope="col">机型</th><th scope="col">整机长×宽×厚（mm）</th><th scope="col">重量（g）</th><th scope="col">刀头／保护盖口径</th><th scope="col">证据口径</th><th scope="col">来源</th><th scope="col">日期</th></tr></thead><tbody>
+<tr><td>徕芬 P3（LFESP3-P）</td><td>59 × 72.5 × 35.4</td><td>187.1</td><td>整机尺寸，质量明确含刀头，保护盖列为附件</td><td>品牌标称</td><td><a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a></td><td>2026-12-03 复核</td></tr>
+<tr><td>有色 MINI 5 PRO（YSFSW50-Z）</td><td>62 × 39 × 52</td><td>约 180 ± 6</td><td>渠道原列为机身，轴序、刀头及盖状态未核</td><td>渠道标称 · 数值为截图转录</td><td><a href="https://item.jd.com/product/suSRZR6WJuamp2ej63qgug.html">京东同型号入口，尺寸源为项目 T30</a></td><td>2026-11-30 截图，2026-12-03 复核转录</td></tr>
+<tr><td>松下 ARC5 Palm（ES-PV6A）</td><td>57 × 72 × 45</td><td>约 145</td><td>带刀整机规格，明确排除保护盖</td><td>日本品牌标称</td><td><a href="https://panasonic.jp/shaver/products/ES-PV6A/spec.html">松下 ES-PV6A 日规</a></td><td>2026-12-03 复核</td></tr>
+<tr><td>博朗 Series 9 Pro+（9667cc）</td><td>168 × 66 × 44</td><td>207</td><td>本体目录，清洁座为附件，刀头／保护盖状态未单列</td><td>日本品牌标称 · 原宽×高×厚已重排</td><td><a href="https://braun-service.jp/wp/wp-content/uploads/2025/11/7779f8905851bda8b170bfc0e8ebc02c.pdf#page=53">博朗日版目录 p.53</a> <a href="https://www.dcs.dk/da/p/1003610238">同型号交叉核对</a></td><td>2025/11 目录路径，2026-12-03 复核</td></tr>
+<tr><td>飞利浦 i9000 Prestige（XP9205/05）</td><td>约 180 × 65 × 70</td><td>约 226</td><td>说明书本体，清洁座、收纳盒单列，盖状态及刀头称量条件未单列</td><td>日本品牌标称 · 说明书近似值</td><td><a href="https://images.webfronts.com/cache/frlniufomfkx.pdf#page=89">飞利浦日本说明书 p.89，厂商原文镜像</a></td><td>2025/07 说明书版，2026-12-03 复核</td></tr>
+<tr><td>徕芬 P3 Pro（LFESP3）</td><td>57.22 × 70.45 × 34.80</td><td>179</td><td>整机尺寸，质量明确含刀头，保护盖列为附件</td><td>中国品牌标称</td><td><a href="https://mp.laifen.net/electric-shaver/p3-pro/specs">徕芬 P3 Pro 中国规格</a></td><td>2026-12-03 复核</td></tr></tbody></table></div>
+<h3 id="stack-2">11.2 厚度预算</h3>
+<p><strong>以裸机 D=35.4 mm（官方标称）为外包络。</strong>用 H 表示刀头到壳底的长轴，W 为两块电芯之间的横向，D 为视窗到后壳的厚度方向。只加同一测线穿过的层，刀组 H 向嵌入与 D 向厚度分别核算。下表带区间的方案推算供早期 CAD 分配，样机零件厚度未测。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>、<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a>。</p>
+<div class="table-wrap"><table><caption>P3 同级初样厚度账 · 单位 mm · 推算为本章预算值</caption><thead><tr><th scope="col">层／局部轴</th><th scope="col">功能</th><th scope="col">厚度区间（mm）</th><th scope="col">依据与计法</th><th scope="col">可信度／应用边界</th></tr></thead><tbody>
+<tr><td>后壳壁 · D</td><td>外形、跌落承载、内部基准</td><td>推算 1.2–2.0；实机未核</td><td>初样包络分配，依据壳、支架分层可见；以壳壁有效厚度计，筋柱另划占位。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a></td><td>T3 · 待壁厚图和最薄处切片</td></tr>
+<tr><td>电芯 · D（侧区）</td><td>储能；两侧各一块</td><td>推算 10–13；实机未核</td><td>每侧项目占位，含电芯外包；极耳、线束转角与老化膨胀单列，厚度不双倍相加。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a></td><td>T3 · 更换为电芯承认图</td></tr>
+<tr><td>隔离／泡棉 · D（侧区）</td><td>防异响、吸收厚差、隔离电芯</td><td>推算 0.4–1.2；实机未核</td><td>项目压缩态分配，压缩回弹及高温蠕变待料样；按单处有效厚度分配。</td><td>T3 · 待装配压缩测试</td></tr>
+<tr><td>主 PCB＋器件 · D（底区）</td><td>主控、桥驱、连接</td><td>推算 4–7；实机未核</td><td>预算包络为板基＋突高器件＋焊脚，U 形板两翼局部侵入另以 3D 板形复查。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a></td><td>T3 · 待 IDF／STEP 与装板量测</td></tr>
+<tr><td>定子＋气隙＋动子 · D（中央）</td><td>驱动与工作气隙，含外框</td><td>推算 20–24；实机未核</td><td>包络暂含电机本体外框。单边气隙 0.30 名义、0.14–0.46 角点属于第 4 章推算，气隙计入模块，勿重复相加。<a href="#assumptions">第 4 章初样假设</a></td><td>T3 · 断电/运动时分别测</td></tr>
+<tr><td>电机隔振／防碰 · D（中央）</td><td>机架与外壳距离、悬置动态裕度</td><td>推算 0.8–1.6；实机未核</td><td>项目预留仅计中央，测油膜、动密封与载荷下的动态侵入后更新。</td><td>T3</td></tr>
+<tr><td>刀架、输出与刀组区 · H／D</td><td>输出接合、浮动及水腔</td><td>刀架局部 H 推算 6–10；刀头外包络 D 28.3（标称）</td><td>局部 H 为设计预留，含传动接合与止挡布置。P3 完整刀头另标 H20.3、W71.1、D28.3。刀架局部 H 已占刀头区。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a></td><td>T1 · 整头外形。T3 · 刀架局部</td></tr>
+<tr><td>刀网材料厚度 · 法向</td><td>皮肤隔离及剪切面</td><td>P3 实机未核；P3 Pro 标称制件厚约 0.055</td><td>Pro 为品牌内部实验室公示，曲面取点与样批未披露；P3 标准版禁止套用。<a href="https://app.laifen.net/electric-shaver/p3-pro">P3 Pro 官网脚注 11</a></td><td>T1 · Pro 声明。P3 实机未核</td></tr>
+<tr><td>前壳／视窗 · D</td><td>外观、透光及密封配合</td><td>推算 1.2–2.4；实机未核</td><td>按穿过视窗的局部净层计，窗口搭边与胶线按 CAD 区分串联／搭接。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 外壳视窗</a></td><td>T3</td></tr>
+<tr><td>防护盖 · D（收纳工况）</td><td>保护刀网，避免误压</td><td>盖壁推算 1–2；相对整机的增厚未核</td><td>项目盖壁建议起点。使用态与收纳态分别建包络；不以盖壁厚直接换算整体增厚。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a></td><td>T3 · 待合盖试装</td></tr>
+<tr><td>线束／装配余量 · D</td><td>插装空间、弯折与压装公差</td><td>中央／侧区推算 0.6–1.6；底区 2–4</td><td>这些值覆盖各自局部线束弯折和装配裕量，采用路径最差截面，勿跨区串加。</td><td>T3 · 工程预留</td></tr></tbody></table></div>
+<div class="assumption"><strong>局部预算闭合示例（T3 方案推算）</strong>。依上表范围，中央 D＝后壳＋机芯＋隔振防碰＋前壳＋线束余量＝23.8–31.6 mm；侧区 D＝后壳＋单块电芯＋隔离泡棉＋前壳＋线束余量＝13.4–20.2 mm；底部 D＝后壳＋PCB＋前壳＋底区线束与装配裕量＝8.4–15.4 mm。取无护盖四个区域的最大值 max(31.6, 20.2, 15.4, 刀头官网标称 D 28.3)＝31.6 mm。与品牌外包络的算例差值为 3.8 mm，仍需在 CAD 中核对外壳曲面、支架重叠和动态极限。侧区 D 的最小值不能作为中央截面的净深度。</div>
+<p>同一 H 基准下，P3 目录整机 H59.0 减主机 H54.3 得 <strong>4.7 mm（标称差值推算）</strong>。目录另标刀头独立 H20.3 mm。两值显示高度包络有重叠，无法单靠外形差量确定嵌入深度、刀架高度或密封压缩。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>。</p>
+<h3 id="stack-3">11.3 堆叠剖面与空间分配</h3>
+<p>剖面沿 H 与 D 展开。青线表示气隙或动态隔离，铜色块表示绕组，顶部为刀网、刀架与收纳罩，底色较浅的侧区电池通过虚线表示投影，PCB 位于下部，外围为前后壳及视窗。图上带「未核」的厚度区间取自预算，截面位置须由三维件图确认。</p>
+<figure class="principle"><div class="principle-canvas" tabindex="0" role="group" aria-label="原理图，窄屏可横向滚动"><img src="tech-figures/12-packaging-section.svg" width="1600" height="900" alt="P3 级后壳、侧置电池、PCB、中央电机、刀架和前壳的纵向堆叠概念图"></div><figcaption><strong>结构图 12　H–D 纵剖与侧区投影</strong>　区间单位为 mm，外包络来自规格，内部厚度为同级方案推算（<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>、<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=96">拆机 01:36</a>、<a href="#stack-2">预算表</a>）。<small>示意图，用于理解原理，不代表实机尺寸</small></figcaption></figure>
+<p><strong>体积分配分母为整机外接盒。</strong>用 P3 标称 H59×W72.5×D35.4 ÷ 1,000＝151.42 cm³。按不重叠的设计占位盒推算：电池 2×(27×17×12)＝11.02 cm³；电机 26×34×23＝20.33 cm³；底部 PCB 11×66×7＝5.08 cm³；湿区及刀头有效占位 18×68×27＝33.05 cm³（独立刀头最大包络另见上表）。各积用 mm³ 换 cm³，按未舍入值除以分母。PCB 在下，电机和电池在中部沿 W 分区，刀头在上，避免把同一体素计两次。余量包含外形圆角、壳壁、支承、密封、线束及尚未分配区，待 CAD 取实体容积复算。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>、<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a>。</p>
+<figure class="principle"><div class="principle-canvas" tabindex="0" role="group" aria-label="原理图，窄屏可横向滚动"><img src="tech-figures/13-space-allocation.svg" width="1600" height="900" alt="外接盒设计情景空间分配：电池 7.3%，电机 13.4%，PCB 3.4%，刀头 21.8%，其余 54.1%"></div><figcaption><strong>结构图 13　外接盒体积分配</strong>　占比为上文的设计包络推算，装配实机占比未核（<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>、<a href="#stack-3">计算方法</a>）。<small>示意图，用于理解原理，不代表实机尺寸</small></figcaption></figure>
+<p><strong>按画面比例估算，仅作刀头平面尺度交叉检查。</strong>在拆机 05:01 的 1280×720 留档帧取右侧标准版。刀头长轴外廓顶、底约 y=12、585 px，跨度 573 px，以官方 W71.1 mm 得 0.124 mm/px。画面右列刀网开孔区的上下界约 y=124、434 px，跨度 310 px，对应该轴投影约 38.5 mm。取点包含曲面和透视误差，未作镜头标定；这个结果仅用于检查刀网开孔区的平面尺度，不能推出网厚、气隙、组件深度或实机体积。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=301">拆机 05:01 刀头特写</a>、<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a>。</p>
+<h3 id="stack-4">11.4 关键尺寸链与公差</h3>
+<p>以刀头座装配面为主基准 A，定位方向为 B 与 C。动态件同时校核最小余隙、最大总成错位和极限压入。表中借用的初样数字只用于试制筛选，版本冻结依赖 11.6 的实际取证。</p>
+<div class="table-wrap"><table><caption>关键尺寸链与公差 · 建议栏数值为初样目标</caption><thead><tr><th scope="col">尺寸链</th><th scope="col">名义值／口径</th><th scope="col">公差来源</th><th scope="col">风险点</th><th scope="col">设计建议</th></tr></thead><tbody>
+<tr><td>刀头与机身贴合面</td><td>实机平面度未核；初样目标 ≤0.08 mm（推算）</td><td>机身顶面、刀头承接面、磁吸件垫高及壳体锁附翘曲</td><td>摇摆、贴合不匀、动刀偏载</td><td>以机身刀头座平面 A 拟基准，分别检两配合面及总成，试验校核目标。</td></tr>
+<tr><td>磁吸／插脚定位</td><td>P3 磁吸为品牌标称；柱孔名义未核；若新方案加定位柱，初样单边间隙 0.05–0.15 mm（推算）</td><td>柱／孔位置、配合尺寸、磁钢胶层、传动端受压变形</td><td>磁吸偏置、装反、偶发断联／顶死</td><td>磁吸提供预紧，几何二次定位及止挡分担剪力。P3 样机内部端子勿直接当作刀头插脚。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a> <a href="https://patents.google.com/patent/WO2026066046A1/zh#claims">WO2026066046A1 权 6 支架插接</a></td></tr>
+<tr><td>电机气隙</td><td>初样单边名义 0.30 mm（推算）；实机未核</td><td>气隙基准、支承定位、贴胶后磁件、动态偏摆和热漂移</td><td>碰擦、横向拉偏、输出散差</td><td>按第 4 章最坏组合与实际热态位移，分别对两路最小动态气隙验算。<a href="#assumptions">第 4 章初样假设</a></td></tr>
+<tr><td>刀网与动刀间隙</td><td>自由状态／加载接触间隙及预压实机未核</td><td>网拱、内刀高度、刀架浮动、弹性预压与磨耗</td><td>夹须、发热、局部穿网</td><td>区分负载接触和允许离缝；由接触印痕、预压—位移和温升确认起点，量产冻结曲面配合轮廓。</td></tr>
+<tr><td>壳体分型面</td><td>成品外观台阶、缝隙及密封压缩未核</td><td>模具收缩、壳体变形、压装、螺钉拧紧顺序</td><td>外观断差、异响、漏水</td><td>分型外观与密封压缩分别建链，密封面独立作平面定位，常温及热稳态都量。</td></tr>
+<tr><td>按键行程</td><td>总行程／接通点／超程实机未核</td><td>面板至键帽、密封件回弹、开关高度、PCB 安装和止挡</td><td>误触、热态卡键、超程损伤</td><td>先冻结开关动作曲线与承压，再用键帽硬止挡吸收超程，验证低温回弹及侧按。</td></tr>
+<tr><td>USB-C 开口</td><td>P3 接口类型标称；开口、中心偏置及插入深度实机未核</td><td>连接器与 USB 小板位置、壳开口、密封、插头包胶外廓</td><td>插头干涉、端子载荷、进水</td><td>以端口中心及插入方向建链，导向先于插合，按连接器和指定线缆图纸填尺寸。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a></td></tr></tbody></table></div>
+<h3 id="stack-5">11.5 装配顺序与可维修性</h3>
+<p>先按公开拆机与标准版样机照片复原零件接口，再按可达性安排由内到外的装配。R1 为用户级耗材更换，R2 为服务级拆修并复测，R3 为不可逆分离或总成更换。设计建议优先把会老化的刀头与密封做成独立更换单元。公开视频显示的是拆机，工厂工艺顺序仍待图纸核实。</p>
+<div class="table-wrap"><table><caption>P3 拆机推演的装配顺序与维修分级</caption><thead><tr><th scope="col">装配顺序（由内至外）</th><th scope="col">拆机依据及证据边界</th><th scope="col">工艺可逆性／维修级别</th></tr></thead><tbody>
+<tr><td>底部接口板与线束就位</td><td>壳底照片 IMG_0862 与视频 01:21 看见底部组件及抽出的机芯；先装为装配推断。固定工艺、局部灌封未核。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=81">拆机 01:21</a></td><td>若螺钉或可拆卡扣，可逆，R2；胶封或超声焊的接口需破坏分离，按 R3。</td></tr>
+<tr><td>支架中置电机，两侧入电芯，布置 U 形主板</td><td>IMG_0867、IMG_0896、IMG_0901 与视频 01:36、06:29 支持位置关系；装入顺序为工程推断。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=96">拆机 01:36</a> <a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a></td><td>机芯框及机械紧固可逆，R2；焊接线束可专业返修，R2；电芯粘接方式未核，有强胶且拆解会伤包膜时整模组更换，R3。</td></tr>
+<tr><td>联接端盖／输出密封，再入主壳</td><td>视频 01:21、04:25、04:40 及 IMG_0869 可对照可分离模组和输出端。端盖压缩量、扭矩及密封工法未核。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=81">拆机 01:21</a> <a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=265">拆机 04:25</a></td><td>可卸螺钉与弹性卡扣可逆，R2；若胶封或超声焊为不可逆分离，R3；复装后重做防水与功能。</td></tr>
+<tr><td>前壳／视窗、按键和密封闭合</td><td>IMG_0892 显示视窗位置；视频 06:29 可见分离外壳和框件，不能仅凭分离形态辨认卡扣、胶粘或超声焊。<a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=389">拆机 06:29 展开帧</a></td><td>完好弹性卡扣可逆，R2；胶粘、超声焊按不可逆拆开计，R3；是否采用这些工法仍未核。</td></tr>
+<tr><td>装刀头与运输保护盖</td><td>P3 官网确认磁吸；IMG_0894 及视频 01:08 显示主机与刀头分离。包装保护盖独立。<a href="https://www.laifen.net/electric-shaver/p3/specs">徕芬 P3 中国规格</a> <a href="https://www.bilibili.com/video/BV1bAGz6oEr5/?t=68">拆机 01:08</a></td><td>磁吸刀头和保护盖可逆，R1，用户可替换；动刀内部拆解与刀网修复归 R2 或更换刀头模组。</td></tr></tbody></table></div>
+<h3 id="stack-6">11.6 尺寸缺口清单</h3>
+<p>优先封闭中央 D 链、刀网剪切界面及干湿分区；由同批实物、图纸及量具能力关闭下表缺口。表内精度是建议测量能力，和零件规格、公差上下限分别管理。</p>
+<div class="table-wrap"><table><caption>样机或图纸补证清单 · 精度为建议测量扩展不确定度 U（k=2）</caption><thead><tr><th scope="col">缺什么</th><th scope="col">怎么测／取什么图</th><th scope="col">建议精度与输出</th></tr></thead><tbody>
+<tr><td>外形、保护盖增厚和质量</td><td>就绪带刀、去盖、装盖分别取包络与称量；跨批记录 SKU 和配置</td><td>初样目标 U≤0.10 mm、U≤0.5 g；按相同状态比尺寸与重量。</td></tr>
+<tr><td>壳壁、视窗胶线及分型台阶</td><td>结构图壁厚图；沿中央与两侧剖切，光学读数；螺钉不同扭矩量变形</td><td>初样目标 U≤0.03 mm；输出最薄和最厚点、胶线及台阶。</td></tr>
+<tr><td>电芯外廓、泡棉压缩、老化膨胀</td><td>索取承认书；低力夹具测包膜轮廓，泡棉自由态和装配态分别实测</td><td>初样目标 U≤0.05 mm；交付侧区最坏包络及应力边界。</td></tr>
+<tr><td>板厚、器件突高、线束及 USB-C </td><td>索取 PCB/器件/插头 STEP；对连接器坐标、焊脚、线束弯曲保持区比对装机</td><td>初样目标 U≤0.05 mm；输出各局部禁布区及插拔左右间隙。</td></tr>
+<tr><td>电机包络、磁座和动态气隙</td><td>三坐标测基准后，在两路的全往复、热态与按压状态用位移仪／高速成像校准</td><td>包络初样 U≤0.05 mm，气隙 U≤0.01 mm；测两侧动态最小值和偏摆。</td></tr>
+<tr><td>贴合平面、定位柱孔及磁吸力</td><td>三坐标扫接触面基准和柱孔中心；测落座、拔出力与装反状态</td><td>尺寸初样 U≤0.02 mm；输出平面度、真位置和插拔力曲线。</td></tr>
+<tr><td>刀网厚度、接触间隙、刀架浮动</td><td>标定显微截面取峰、谷及孔缘；受控法向载荷下同步测动刀浮动／刃面接触</td><td>网厚和刃间隙初样 U≤0.005 mm，浮动量 U≤0.03 mm；区分无载与加压。</td></tr>
+<tr><td>按键行程及启动力</td><td>力位移仪测键帽到接通和到硬止挡；冷热分别测按压与回弹</td><td>初样目标 U≤0.02 mm；输出力—位移闭环和有效行程。</td></tr></tbody></table></div>
+</section>
 <footer><p class="note">优先补证：同刀头带载位移／反力／相位曲线；样机耐久、IP 和标准声功率；有色总成拓扑与来源。<span class="back"> <a href="#top">返回顶部</a></span></p></footer>
 </main></body></html>
