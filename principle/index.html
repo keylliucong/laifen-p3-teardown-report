@@ -57,6 +57,8 @@ details{margin-top:7px;font-size:13px;color:var(--mute)}summary{cursor:pointer;c
 .phase-marker{cursor:pointer}.phase-marker circle{fill:white;stroke:#0B4F6C}.phase-marker text{font-weight:700}
 .phase-marker:hover circle,.phase-marker:focus-visible circle{fill:#d9f2ef;stroke-width:1.7}
 .phase-key{color:#52616b;font-size:12px;display:flex;flex-wrap:wrap;gap:6px 13px;margin:7px 0 0}
+.gif-download{color:#52616b;font-size:13px;margin:7px 0 0}
+.gif-download a{color:inherit;text-underline-offset:2px}
 #scrub-area{cursor:ew-resize;touch-action:pan-y}
 @media(max-width:720px){.linked-layout{grid-template-columns:minmax(0,1fr);grid-template-areas:"figure" "rail"}.linked-rail{border-left:0;border-top:1px solid #d9e1e4;padding:9px 0 0}.exterior svg{height:auto}}
 .act-navigation{display:flex;gap:6px 12px;flex-wrap:wrap;margin:11px 0 0;color:#0B4F6C;font-size:13px}
@@ -266,6 +268,7 @@ details{margin-top:7px;font-size:13px;color:var(--mute)}summary{cursor:pointer;c
 </figure>
 </div>
 <div class="phase-key" aria-label="三个相位标记"><span>A 位移过零</span><span>B 极值换向</span><span>C 断电采样</span></div>
+<p class="gif-download">动图版本（10 s 全程、20 fps，剖面与波形同一拍）：<a href="assets/linked-sync.gif" download>linked-sync.gif</a></p>
 <details><summary>图元依据与模型口径</summary>
 <ul class="claims">
 <li>L2 正面轮廓和窗口据徕芬官方关键帧 L-2209，对照样机 IMG_0869 和拆机 02:05。外观描摹只到前框开窗、可见绕组和输出端。 <a data-cite="official" href="#src-official">官方动画 36:49</a></li>

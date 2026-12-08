@@ -6,6 +6,10 @@
 
 从[首页一页纸](https://keylliucong.github.io/laifen-p3-teardown-report/)进入[八章全文](https://keylliucong.github.io/laifen-p3-teardown-report/v2/)，也可查阅 [v1 历史版](https://keylliucong.github.io/laifen-p3-teardown-report/v1/)。T1 为一手文档，T2 为多渠道交叉印证，T3 为推断与旁证。
 
+## 原理图解
+
+[直线电机剃须刀 · 工作原理图解](principle/) 为九幕单文件页。其中「F1-2 / A4-4 同一拍，剖面和波形一起动」另有动图版：[GIF（10 s 全程、20 fps、990×1423、3 MB）](principle/assets/linked-sync.gif)，由页面同一份代码逐帧导出，剖面、电流、位移、反电势与播放头同拍。
+
 ## BOM
 
 只列物料、不含单价：[有色 MINI 5 PRO](bom/yoose-mini5pro-bom.md) · [徕芬 P3](bom/laifen-p3-bom.md) · [对照](bom/对照.md)
